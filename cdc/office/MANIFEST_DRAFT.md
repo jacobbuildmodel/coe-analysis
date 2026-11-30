@@ -6,7 +6,7 @@ The md5 of every file the seal fixes. Paths are relative to `cdc/`.
 Compare with `python3 cdc/14_manifest.py --check`.
 
 ```
-90c3094e5787f2966e2102b3a74003f7  THESIS.md
+566fa026f19f22837ec57e7f85ee15e7  THESIS.md
 4199fb1f43b9b1b105907d14da05426f  ALTERNATIVES.md
 c516f35c61b0d3b72790ecb844aafbcb  events.csv
 c93224b0a3ecd044207b8f7f65bc96ee  office/COVERAGE.txt
@@ -16,7 +16,7 @@ bef81c43654ce0c63c66f7c312f885f1  10_load.py
 41b035a1767ef7773c218a9b08a3da07  11_tests.py
 bc42785559fd9eabcab5235ddfeeb491  12_alternatives.py
 f72e4c4eb6cd0471713c3ad072341815  14_manifest.py
-800d00876a91460807a98236e418ccd9  cdclib.py
+523eae7a5b7bdc3f71b9cb9401cfa837  cdclib.py
 e9cfb77c19ad01bcde9761c31766dfbc  requirements.txt
 ce3b1451fd1957f11076765b333b237e  run_all.sh
 7d4276576c30c4c5d0f272267fb9ff82  tests/make_fixtures.py

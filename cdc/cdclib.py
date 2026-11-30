@@ -208,7 +208,7 @@ def rank_sum_p(a, b):
 
 TITLE_HELD = ("Hawker prices did not average 0.5 points above usual against restaurants "
               "at 5 CDC voucher launches")
-TITLE_HELD_STEP = ("Hawker prices averaged under 0.5 points above usual against restaurants "
+TITLE_HELD_STEP = ("Hawker prices averaged a small step above usual against restaurants "
                    "at 5 CDC voucher launches")
 TITLE_FAILED = ("Hawker prices averaged at least 0.5 points above usual against restaurants "
                 "at 5 CDC voucher launches")

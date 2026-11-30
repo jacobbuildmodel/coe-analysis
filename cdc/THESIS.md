@@ -287,7 +287,9 @@ seen four times in five (m) and the detection rate (d), from section 4. For
 T3's two launches: S3, its pooled excess, and d3, its detection rate. "rose" or
 "rise" if the value is 0 or above, "fell" or "fall" if below; "more" if S (or
 S3) is 0 or above, "less" if below. "Usual" is the mean over the placebo years
-of section 4. "Restaurant prices" and "restaurants" mean rows 1.11.1
+of section 4. "A small step" in a title means an S above 0 and below the
+0.5-point step, the smallest that matters (section 2), with p below 0.05.
+"Restaurant prices" and "restaurants" mean rows 1.11.1
 (Restaurants, Cafes & Pubs) and 1.11.2 (Fast Food Restaurants), averaged as in
 section 3.
 
@@ -349,7 +351,7 @@ Result sentence, not scored:
 Titles (at most 100 characters; fixed now; picked by T1 and, for a held T1, by
 T2):
 - T1 held, with p 0.05 or above or S at or below 0: "Hawker prices did not average 0.5 points above usual against restaurants at 5 CDC voucher launches"
-- T1 held, with p below 0.05 and S above 0: "Hawker prices averaged under 0.5 points above usual against restaurants at 5 CDC voucher launches"
+- T1 held, with p below 0.05 and S above 0: "Hawker prices averaged a small step above usual against restaurants at 5 CDC voucher launches"
 - T1 failed, either sign of W: "Hawker prices averaged at least 0.5 points above usual against restaurants at 5 CDC voucher launches"
 - T1 not scored: "Hawker prices and CDC vouchers: the monthly price test could not give an answer"
 
