@@ -7,8 +7,8 @@ is sealed, the header changes to SEALED with the date and the commit, and the
 file is never edited again; changes go in `THESIS_ADDENDUM.md`, dated, and are
 reported, not applied to the scoring.
 
-Confidences are Jacob's alone. Every scored line below carries
-"Confidence: (Jacob)" until he sets it.
+Confidences are Jacob's alone. He set the four below on 28 November 2026, each
+with a line on why in his own words, recorded as he wrote them.
 
 ## 1. The question
 
@@ -30,7 +30,8 @@ a higher price).
 (b) Discuss whether CDC vouchers or untied cash transfers are more effective in
 raising households' real purchasing power.
 
-**Sealed question.** Did hawker food prices step up when CDC vouchers were issued?
+**Sealed question.** Did hawker prices average 0.5 points or more above usual
+against restaurant prices at CDC voucher launches?
 
 **Method.** A placebo-month test on the monthly Consumer Price Index (CPI): the
 change in hawker prices relative to restaurant and fast-food prices across each
@@ -52,9 +53,11 @@ or where.
 
 ## 2. My thesis
 
-Hawker prices did not step up when the vouchers were issued. Any step at a
-launch, measured against restaurant and fast-food prices, was smaller than 0.5
-percentage points over the launch month and the month after.
+Hawker prices did not step up by 0.5 percentage points or more when the
+vouchers were issued. Averaged over the five launches outside January, the step
+in hawker prices against restaurant and fast-food prices, beyond the usual for
+the same months of the years before the scheme, was smaller than 0.5 percentage
+points, from the month before each launch to the month after.
 
 Why 0.5: it is the smallest effect that matters for the decision, fixed at
 Checkpoint 0 (5 November 2026). Below it, even a tranche that moved prices took
@@ -180,7 +183,10 @@ Launches: Dec 2021, May 2022, Jun 2024, May 2025, Jun 2026. Windows: 2021 Nov to
 Placebo years 2005 to 2020 (December), 2005 to 2021 (May and June).
 Statistic: the pooled excess S.
 Holds if S is below 0.5 percentage points. Fails if S is 0.5 or above.
-Confidence: (Jacob)
+**Confidence at seal: 70%** (Jacob, 28 Nov 2026). Why, in his words: "The
+economic mechanism for a repeated, hawker-specific price response is weak.
+Competition and spending substitution should limit pass-through. Five launches
+provide some opportunity for anticipation, however."
 
 **T2. Whether any step shows at those five launches.**
 Same launches, windows, placebo years and series as T1.
@@ -190,14 +196,20 @@ distribution). Fails if p is below 0.05.
 T2 is not independent of T1: both use the same S. When Gate D passes, a T1
 that fails almost always means a T2 that fails; T2 can also fail alone, on a step that shows
 but is smaller than 0.5.
-Confidence: (Jacob)
+**Confidence at seal: 55%** (Jacob, 28 Nov 2026). Why, in his words: "The most
+difficult prediction. A small but consistent relative price effect could push
+the average into the historical tail. I would not treat the absence of a large
+effect as evidence that the average will remain statistically ordinary."
 
 **T3. The size of the step at the two January launches without a GST rise.**
 Launches: Jan 2025, Jan 2026. Windows: 2024 Dec to 2025 Feb, 2025 Dec to 2026
 Feb. Placebo Januaries 2006 to 2021.
 Statistic: the pooled excess S.
 Holds if S is below 0.5 percentage points. Fails if S is 0.5 or above.
-Confidence: (Jacob)
+**Confidence at seal: 60%** (Jacob, 28 Nov 2026). Why, in his words: "The
+baseline accounts for ordinary January resets, but two observations make the
+result vulnerable to one unusually large step. Less confidence than C1." (His "C1"
+is T1.)
 
 **T4. The forward prediction: the January 2027 tranche (S$300).**
 Launch: Jan 2027. Window: 2026 Dec to 2027 Feb. Placebo Januaries 2006 to 2021.
@@ -211,9 +223,14 @@ line is a number fixed by the 2006 to 2021 data; it is published when the data
 is opened, before January 2027. Scored when the 2027 Feb index is published
 (23 March 2027 on SingStat's calendar). If no tranche for all households is
 issued in January 2027, T4 is void and drops out.
-Confidence: (Jacob)
+**Confidence at seal: 90%** (Jacob, 28 Nov 2026). Why, in his words: "Exceeding
+a twenty-year maximum is a demanding condition. The historical maximum likely
+captures some substantial cost shocks. Seller learning is a plausible risk, but
+not enough on its own to make an exceptional step likely."
 
-Expected number holding: (from Jacob's numbers)
+Expected number holding: **2.75 of 4** (0.70 + 0.55 + 0.60 + 0.90), from
+Jacob's confidences. T1 and T2 read the same S, so the actual count spreads wider
+than four independent calls would.
 
 Each confidence is the chance the test holds if it is scored. A test that is not
 scored (section 5) or void drops out of the count and of the Brier score.

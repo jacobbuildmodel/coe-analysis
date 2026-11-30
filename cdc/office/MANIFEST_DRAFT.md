@@ -6,7 +6,7 @@ The md5 of every file the seal fixes. Paths are relative to `cdc/`.
 Compare with `python3 cdc/14_manifest.py --check`.
 
 ```
-44ef9bc810a7d91018844d8177df9d8e  THESIS.md
+90c3094e5787f2966e2102b3a74003f7  THESIS.md
 4199fb1f43b9b1b105907d14da05426f  ALTERNATIVES.md
 c516f35c61b0d3b72790ecb844aafbcb  events.csv
 c93224b0a3ecd044207b8f7f65bc96ee  office/COVERAGE.txt
