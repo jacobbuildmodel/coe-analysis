@@ -1,11 +1,13 @@
 # THESIS -- cdc piece: CDC vouchers and hawker food prices
 
-**UNSEALED DRAFT, 24 November 2026.** Not sealed, not scored. Written before any
-index value of any row was opened: SingStat was read for labels, codes and
-periods only (`00_coverage.py`, output in `office/COVERAGE.txt`). When this file
-is sealed, the header changes to SEALED with the date and the commit, and the
-file is never edited again; changes go in `THESIS_ADDENDUM.md`, dated, and are
-reported, not applied to the scoring.
+**SEALED, 4 December 2026 (Singapore time), in the commit "cdc: SEAL", which
+adds only `SEAL_MANIFEST.md` (the md5 of this file, ALTERNATIVES.md, events.csv,
+office/COVERAGE.txt and every script) and `PURPOSE_REVIEW.md` (the seal-stage
+purpose review of this file). Not scored. First drafted 24 November 2026.
+Written before any index value of any row was opened: SingStat was read for
+labels, codes and periods only (`00_coverage.py`, output in
+`office/COVERAGE.txt`). After the seal this file is never edited; changes go in
+`THESIS_ADDENDUM.md`, dated, and are reported, not applied to the scoring.**
 
 Confidences are Jacob's alone. He set the four below on 28 November 2026, each
 with a line on why in his own words, recorded as he wrote them.

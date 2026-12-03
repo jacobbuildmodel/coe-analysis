@@ -1,7 +1,8 @@
 # ALTERNATIVES -- cdc piece: sealed alternative specifications
 
-**UNSEALED DRAFT, 24 November 2026.** Sealed with THESIS.md and listed in
-SEAL_MANIFEST.md. Written before any index value was opened.
+**SEALED, 4 December 2026 (Singapore time),** with THESIS.md in the commit
+"cdc: SEAL", and listed in SEAL_MANIFEST.md. First drafted 24 November 2026.
+Written before any index value was opened.
 
 Each alternative changes one thing in the main specification of THESIS.md
 section 4 to answer one named referee objection. Each is scored by the same
