@@ -108,14 +108,17 @@ clean = "lta-ab/out lta-ab/figs"
 command = "bash lta-ab/run_all.sh"
 
 # ------------------------------------------------------------------ cdc
-# CDC vouchers and hawker food prices: an UNSEALED DRAFT (draft PR #21). No seal
-# table until the seal commit adds cdc/SEAL_MANIFEST.md with cdc/PURPOSE_REVIEW.md.
-# Until then 14_manifest.py --check compares with the draft list,
-# cdc/office/MANIFEST_DRAFT.md. The synthetic suite uses invented data only.
+# CDC vouchers and hawker food prices. Sealed 4 Dec 2026 in 8e9d09f "cdc: SEAL"
+# (SEAL_MANIFEST.md with PURPOSE_REVIEW.md, PAPER TRACK); merged as 586b6b0. cdc/SEALED
+# added after the open page went live (5 Dec 2026). The synthetic suite uses invented data only.
 [pieces.cdc]
 dir = "cdc"
 python = "3.12"           # cdc/requirements.txt: pinned on Python 3.12
 requirements = "cdc/requirements.txt"
+
+[pieces.cdc.seal]
+kind = "manifest"         # cdc/SEAL_MANIFEST.md, added in 8e9d09f "cdc: SEAL"
+thesis = "strict"         # "After the seal this file is never edited; changes go in THESIS_ADDENDUM.md"
 
 [pieces.cdc.fast]
 tests = "cdc/tests"
