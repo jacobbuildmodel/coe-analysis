@@ -1,0 +1,41 @@
+cdc piece - raw data provenance
+retrieved  2026-12-05 11:44:50 UTC
+source     SingStat Table Builder M213751, Consumer Price Index (CPI), 2024 As Base Year, Monthly
+licence    Singapore Open Data Licence version 1.0
+
+file  M213751_1.11.3.json
+  url    https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213751?seriesNoORrowNo=1.11.3&limit=2000
+  bytes  10419
+  md5    fb0efdd6237460f999f24fe1d4503a2a
+file  M213751_1.11.1.json
+  url    https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213751?seriesNoORrowNo=1.11.1&limit=2000
+  bytes  10399
+  md5    0c01a3afa1362906d8cd3ef75d60bddc
+file  M213751_1.11.2.json
+  url    https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213751?seriesNoORrowNo=1.11.2&limit=2000
+  bytes  10392
+  md5    1089e55329d1317e8ac790e604cf62b8
+file  M213751_1.03.2.3.json
+  url    https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213751?seriesNoORrowNo=1.03.2.3&limit=2000
+  bytes  6071
+  md5    794af25d6c204babda19c7099d5ec2af
+file  M213751_1.11.3.1.json
+  url    https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213751?seriesNoORrowNo=1.11.3.1&limit=2000
+  bytes  4369
+  md5    ca69684d834d92962b0b8f051c0d186d
+file  M213751_1.11.3.2.json
+  url    https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213751?seriesNoORrowNo=1.11.3.2&limit=2000
+  bytes  4383
+  md5    6042952885044991d0c64431ac4fbf35
+file  M213751_1.11.1.1.json
+  url    https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213751?seriesNoORrowNo=1.11.1.1&limit=2000
+  bytes  2215
+  md5    a79c68902ea89aa5b8fcccf1470eb8d4
+file  M213751_1.11.json
+  url    https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213751?seriesNoORrowNo=1.11&limit=2000
+  bytes  17028
+  md5    cd3304baa2305532ea529b1e5424ebc7
+file  M213751_1.json
+  url    https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213751?seriesNoORrowNo=1&limit=2000
+  bytes  29318
+  md5    f7575139f1c563e66abeee31d05ac8c4
