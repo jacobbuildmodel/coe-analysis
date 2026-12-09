@@ -54,6 +54,8 @@ WHAT = {
     "T3": "The average step at the two January launches without a GST rise is below 0.5 percentage points",
     "T4": "January 2027 is not above the largest January excess of 2006 to 2021",
 }
+# C2's mean excess in the independent rebuild (pp), printed beside this run's in RESULTS.md's last paragraph.
+REBUILD_C2_MEAN = "1.376"
 WORD = {"HOLDS": "held", "FAILS": "failed", "NOT SCORED": "not scored",
         "PENDING": "pending", "PASS": "passed", "FAIL": "failed"}
 
@@ -152,7 +154,8 @@ def chart(windows, s_mean, q95):
              f"{'above' if s_mean >= 0 else 'below'} usual, under the 0.5 line")
     cap = ("Filled dots: each launch, the change in hawker prices against restaurant prices "
            "from the month before to the month after, less the usual change for those months. "
-           "Open dots: the same months in each earlier year, 2005 to 2021.")
+           "Open dots: the same months in each earlier year: 2005 to 2020 for December, "
+           "2005 to 2021 for May and June.")
     s = []
     y = 28
     tl = textwrap.wrap(title, 46)
@@ -260,7 +263,7 @@ def results(tests, alts, launches, head, t4rows, t4lines, events):
     o.append("")
     for k in ("C2", "T1", "T3"):
         o.append(f"- {k}: {t[k]['note']}.")
-    o.append(f"- T2 reads the same average as T1. Beside it, as THESIS section 7 requires, "
+    o.append(f"- T2 reads the same average as T1. Beside it, as THESIS section 7 requires, A5 "
              f"{t['T2']['note'].split('; A5 beside T2 ')[1]}.")
     o.append(f"- T3 is not scored: Gate D (THESIS section 4, step 6) needs a detection rate of at least 0.80 and "
              f"T3's is {note_value(t['T3']['note'], 'gate D detection'):.3f}. Its measured average "
@@ -356,11 +359,14 @@ def results(tests, alts, launches, head, t4rows, t4lines, events):
     o.append("python3 cdc/13_results.py    # this file, out/t4_line.csv, out/placebo_windows.csv, the chart, CHECKSUMS.md5")
     o.append("```")
     o.append("")
+    # The rebuild's own C2 figure (its report, 8 December 2026); this run's is read from out/tests.csv.
+    # Wording from the checker's ruling of 9 December 2026 (fix 1).
     o.append("An independent rebuild from THESIS.md, ALTERNATIVES.md, events.csv and the raw files alone, written "
              "without sight of these scripts and hashed before this pipeline was run on 8 December 2026, gave the same "
-             "controls, verdicts, alternative counts, title and sentences. Four printed figures differ in the fourth "
-             "decimal place (the T1 detection rate, and A5's averages, where the earlier pace can be scaled by "
-             "compounding, as here, or in a straight line); none is near a line.")
+             "controls, verdicts, alternative counts, title and sentences. A few secondary figures differ slightly, "
+             "because the sealed text allows two ways to scale an earlier pace and to read a percentile: C2's mean "
+             f"excess ({note_value(t['C2']['note'], 'mean excess'):.3f} here, {REBUILD_C2_MEAN} there), A5's figures, "
+             "and A5's line for T4. No result changes.")
     o.append("")
     (HERE / "RESULTS.md").write_text("\n".join(o), encoding="ascii", newline="\n")
     print("wrote RESULTS.md")

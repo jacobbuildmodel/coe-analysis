@@ -26,7 +26,7 @@ Written by `13_results.py` from `out/`, which the sealed scripts wrote (`bash cd
 - C2: mean excess +1.398 pp; placebo draws 225 (exact).
 - T1: scored; S +0.238 pp; p 0.0835; q95 +0.287; gate D detection 0.929; smallest step seen 4 times in 5 0.415 pp; placebo draws 1336336 (exact); launches 5.
 - T3: gate D: cannot see a 0.5 pp step; S +0.085 pp; p 0.3580; q95 +0.498; gate D detection 0.453; smallest step seen 4 times in 5 0.706 pp; placebo draws 256 (exact); launches 2.
-- T2 reads the same average as T1. Beside it, as THESIS section 7 requires, (each window less its own earlier pace; reported, not scored): S +0.221 pp; p 0.0709.
+- T2 reads the same average as T1. Beside it, as THESIS section 7 requires, A5 (each window less its own earlier pace; reported, not scored): S +0.221 pp; p 0.0709.
 - T3 is not scored: Gate D (THESIS section 4, step 6) needs a detection rate of at least 0.80 and T3's is 0.453. Its measured average (+0.0853) is therefore not a result, and THESIS section 5 bars reporting it as "no link".
 
 ## Scorecard
@@ -140,4 +140,4 @@ bash cdc/run_all.sh          # synthetic suite, sealed steps 10 to 12, manifest 
 python3 cdc/13_results.py    # this file, out/t4_line.csv, out/placebo_windows.csv, the chart, CHECKSUMS.md5
 ```
 
-An independent rebuild from THESIS.md, ALTERNATIVES.md, events.csv and the raw files alone, written without sight of these scripts and hashed before this pipeline was run on 8 December 2026, gave the same controls, verdicts, alternative counts, title and sentences. Four printed figures differ in the fourth decimal place (the T1 detection rate, and A5's averages, where the earlier pace can be scaled by compounding, as here, or in a straight line); none is near a line.
+An independent rebuild from THESIS.md, ALTERNATIVES.md, events.csv and the raw files alone, written without sight of these scripts and hashed before this pipeline was run on 8 December 2026, gave the same controls, verdicts, alternative counts, title and sentences. A few secondary figures differ slightly, because the sealed text allows two ways to scale an earlier pace and to read a percentile: C2's mean excess (1.398 here, 1.376 there), A5's figures, and A5's line for T4. No result changes.
