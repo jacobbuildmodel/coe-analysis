@@ -1,0 +1,33 @@
+test,spec,objection,result,value,same_as_main,note
+T1,main,,HOLDS,0.2378,yes,scored; S +0.238 pp; p 0.0835; q95 +0.287; gate D detection 0.929; smallest step seen 4 times in 5 0.415 pp; placebo draws 1336336 (exact); launches 5
+T1,A1,the window is too short,NOT SCORED,0.2506,no,gate D: cannot see a 0.5 pp step; S +0.251 pp; p 0.1303; q95 +0.393; gate D detection 0.655; smallest step seen 4 times in 5 0.571 pp; placebo draws 1336336 (exact); launches 5
+T1,A2,the comparison rows are substitutes and some take vouchers,NOT SCORED,-0.0534,no,gate D: cannot see a 0.5 pp step; S -0.053 pp; p 0.5897; q95 +0.393; gate D detection 0.672; smallest step seen 4 times in 5 0.598 pp; placebo draws 1336336 (exact); launches 5
+T1,A3a,the geometric mean of two rows hides one of them (restaurants only),HOLDS,0.1590,yes,scored; S +0.159 pp; p 0.1909; q95 +0.312; gate D detection 0.854; smallest step seen 4 times in 5 0.460 pp; placebo draws 1336336 (exact); launches 5
+T1,A3b,the geometric mean of two rows hides one of them (fast food only),HOLDS,0.3167,yes,scored; S +0.317 pp; p 0.0508; q95 +0.318; gate D detection 0.849; smallest step seen 4 times in 5 0.467 pp; placebo draws 1336336 (exact); launches 5
+T1,A4,the placebo years hold a GST rise and the pandemic,HOLDS,0.2211,yes,scored; S +0.221 pp; p 0.1052; q95 +0.298; gate D detection 0.915; smallest step seen 4 times in 5 0.436 pp; placebo draws 460992 (exact); launches 5
+T1,A5,a fixed pre-2022 baseline ignores the trend,HOLDS,0.2209,yes,scored; S +0.221 pp; p 0.0709; q95 +0.251; gate D detection 0.962; smallest step seen 4 times in 5 0.371 pp; placebo draws 983040 (exact); launches 5
+T1,A6,the June 2026 launch followed an energy shock,HOLDS,0.2022,yes,scored; S +0.202 pp; p 0.1283; q95 +0.331; gate D detection 0.851; smallest step seen 4 times in 5 0.470 pp; placebo draws 78608 (exact); launches 4
+T1,A7,the June 2024 launch came on the 25th,HOLDS,0.2323,yes,scored; S +0.232 pp; p 0.0759; q95 +0.273; gate D detection 0.949; smallest step seen 4 times in 5 0.393 pp; placebo draws 1336336 (exact); launches 5
+T2,main,,HOLDS,0.0835,yes,scored; S +0.238 pp; p 0.0835; q95 +0.287; gate D detection 0.929; smallest step seen 4 times in 5 0.415 pp; placebo draws 1336336 (exact); launches 5
+T2,A1,the window is too short,NOT SCORED,0.1303,no,gate D: cannot see a 0.5 pp step; S +0.251 pp; p 0.1303; q95 +0.393; gate D detection 0.655; smallest step seen 4 times in 5 0.571 pp; placebo draws 1336336 (exact); launches 5
+T2,A2,the comparison rows are substitutes and some take vouchers,NOT SCORED,0.5897,no,gate D: cannot see a 0.5 pp step; S -0.053 pp; p 0.5897; q95 +0.393; gate D detection 0.672; smallest step seen 4 times in 5 0.598 pp; placebo draws 1336336 (exact); launches 5
+T2,A3a,the geometric mean of two rows hides one of them (restaurants only),HOLDS,0.1909,yes,scored; S +0.159 pp; p 0.1909; q95 +0.312; gate D detection 0.854; smallest step seen 4 times in 5 0.460 pp; placebo draws 1336336 (exact); launches 5
+T2,A3b,the geometric mean of two rows hides one of them (fast food only),HOLDS,0.0508,yes,scored; S +0.317 pp; p 0.0508; q95 +0.318; gate D detection 0.849; smallest step seen 4 times in 5 0.467 pp; placebo draws 1336336 (exact); launches 5
+T2,A4,the placebo years hold a GST rise and the pandemic,HOLDS,0.1052,yes,scored; S +0.221 pp; p 0.1052; q95 +0.298; gate D detection 0.915; smallest step seen 4 times in 5 0.436 pp; placebo draws 460992 (exact); launches 5
+T2,A5,a fixed pre-2022 baseline ignores the trend,HOLDS,0.0709,yes,scored; S +0.221 pp; p 0.0709; q95 +0.251; gate D detection 0.962; smallest step seen 4 times in 5 0.371 pp; placebo draws 983040 (exact); launches 5
+T2,A6,the June 2026 launch followed an energy shock,HOLDS,0.1283,yes,scored; S +0.202 pp; p 0.1283; q95 +0.331; gate D detection 0.851; smallest step seen 4 times in 5 0.470 pp; placebo draws 78608 (exact); launches 4
+T2,A7,the June 2024 launch came on the 25th,HOLDS,0.0759,yes,scored; S +0.232 pp; p 0.0759; q95 +0.273; gate D detection 0.949; smallest step seen 4 times in 5 0.393 pp; placebo draws 1336336 (exact); launches 5
+T3,main,,NOT SCORED,0.0853,yes,gate D: cannot see a 0.5 pp step; S +0.085 pp; p 0.3580; q95 +0.498; gate D detection 0.453; smallest step seen 4 times in 5 0.706 pp; placebo draws 256 (exact); launches 2
+T3,A1,the window is too short,NOT SCORED,-0.1142,yes,gate D: cannot see a 0.5 pp step; S -0.114 pp; p 0.5409; q95 +0.886; gate D detection 0.164; smallest step seen 4 times in 5 1.195 pp; placebo draws 256 (exact); launches 2
+T3,A2,the comparison rows are substitutes and some take vouchers,NOT SCORED,0.1689,yes,gate D: cannot see a 0.5 pp step; S +0.169 pp; p 0.4008; q95 +0.729; gate D detection 0.367; smallest step seen 4 times in 5 1.135 pp; placebo draws 256 (exact); launches 2
+T3,A3a,the geometric mean of two rows hides one of them (restaurants only),NOT SCORED,-0.0302,yes,gate D: cannot see a 0.5 pp step; S -0.030 pp; p 0.4553; q95 +0.518; gate D detection 0.438; smallest step seen 4 times in 5 0.771 pp; placebo draws 256 (exact); launches 2
+T3,A3b,the geometric mean of two rows hides one of them (fast food only),NOT SCORED,0.1995,yes,gate D: cannot see a 0.5 pp step; S +0.199 pp; p 0.3152; q95 +0.865; gate D detection 0.211; smallest step seen 4 times in 5 1.211 pp; placebo draws 256 (exact); launches 2
+T3,A4,the placebo years hold a GST rise and the pandemic,NOT SCORED,0.1112,yes,gate D: cannot see a 0.5 pp step; S +0.111 pp; p 0.3379; q95 +0.398; gate D detection 0.646; smallest step seen 4 times in 5 0.597 pp; placebo draws 144 (exact); launches 2
+T3,A5,a fixed pre-2022 baseline ignores the trend,NOT SCORED,0.2268,yes,gate D: cannot see a 0.5 pp step; S +0.227 pp; p 0.2699; q95 +0.568; gate D detection 0.422; smallest step seen 4 times in 5 0.799 pp; placebo draws 225 (exact); launches 2
+T4,main,,PENDING,,yes,launch window not published yet
+T4,A1,the window is too short,PENDING,,yes,launch window not published yet
+T4,A2,the comparison rows are substitutes and some take vouchers,PENDING,,yes,launch window not published yet
+T4,A3a,the geometric mean of two rows hides one of them (restaurants only),PENDING,,yes,launch window not published yet
+T4,A3b,the geometric mean of two rows hides one of them (fast food only),PENDING,,yes,launch window not published yet
+T4,A4,the placebo years hold a GST rise and the pandemic,PENDING,,yes,launch window not published yet
+T4,A5,a fixed pre-2022 baseline ignores the trend,PENDING,,yes,launch window not published yet
