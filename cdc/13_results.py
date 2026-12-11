@@ -60,6 +60,20 @@ WORD = {"HOLDS": "held", "FAILS": "failed", "NOT SCORED": "not scored",
         "PENDING": "pending", "PASS": "passed", "FAIL": "failed"}
 
 
+def record_status(result):
+    """The status on the site's record, apart from the sealed verdict (Jacob's ruling, 11 December 2026).
+
+    A test the sealed gate does not score is recorded as void, as the record's earlier voids were
+    (16 November 2026): it stays in the public record, out of the count of resolved predictions and
+    out of the Brier score. The verdict itself (out/tests.csv, written by the sealed scripts) is
+    unchanged and is printed as it stands everywhere else in RESULTS.md.
+    """
+    if result == "NOT SCORED":
+        return ("VOID on the site's record (Jacob's ruling, 11 December 2026): not scored by the sealed "
+                "gate, so it stays in the record, out of the count and the Brier score")
+    return result
+
+
 def read(name):
     with open(OUT / name, newline="", encoding="ascii") as f:
         return list(csv.DictReader(f))
@@ -273,7 +287,7 @@ def results(tests, alts, launches, head, t4rows, t4lines, events):
     o.append("")
     o.append(f"- Scored: {' '.join(scored)} ({len(scored)}); held: {len(held)}.")
     for k in ("T1", "T2", "T3", "T4"):
-        o.append(f"- {k}: {t[k]['result']}; confidence at seal {CONFIDENCE[k]}%.")
+        o.append(f"- {k}: {record_status(t[k]['result'])}; confidence at seal {CONFIDENCE[k]}%.")
     o.append(f"- Held {len(held)} of {len(scored)} scored, against an expected {exp:.2f} (the sum of the confidences "
              f"of the scored tests). The seal's 2.75 of 4 counted all four.")
     o.append(f"- Brier score: {brier:.3f} (mean over the scored tests; a test that is not scored or is pending "

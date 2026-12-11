@@ -34,7 +34,7 @@ Written by `13_results.py` from `out/`, which the sealed scripts wrote (`bash cd
 - Scored: T1 T2 (2); held: 2.
 - T1: HOLDS; confidence at seal 70%.
 - T2: HOLDS; confidence at seal 55%.
-- T3: NOT SCORED; confidence at seal 60%.
+- T3: VOID on the site's record (Jacob's ruling, 11 December 2026): not scored by the sealed gate, so it stays in the record, out of the count and the Brier score; confidence at seal 60%.
 - T4: PENDING; confidence at seal 90%.
 - Held 2 of 2 scored, against an expected 1.25 (the sum of the confidences of the scored tests). The seal's 2.75 of 4 counted all four.
 - Brier score: 0.146 (mean over the scored tests; a test that is not scored or is pending drops out, THESIS section 6).
