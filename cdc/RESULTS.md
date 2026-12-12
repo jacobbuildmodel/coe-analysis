@@ -128,6 +128,19 @@ T2's result under each specification is in `out/alternatives.csv`; it is NOT SCO
 
 `excluded_gst`: the January 2023 and 2024 launches fell in the months GST rose; restaurants and fast-food chains charge GST and most hawkers do not, so the gap fell for a reason that is not the voucher. They are in no scored test and are used once, in control C2. `out/placebo_windows.csv` lists, for each T1 launch month, the same window in every placebo year (the open dots in `figs/cdc_chart1_launches.svg`).
 
+## Added after the data was opened: an exploratory range, which scores nothing (`out/exploratory_range.csv`)
+
+Written by `15_exploratory_range.py` on 12 December 2026 (`THESIS_ADDENDUM.md`, item 1). It is not sealed, it changes no test, line or verdict, and it covers only the five launches outside January. It reads the same 1336336 placebo averages that T1 and T2 are set against, every one counted.
+
+| | From, pp | To, pp | On a S$5 plate, cents |
+|---|---|---|---|
+| Earlier years: the middle 90 per cent of averages of five (5th to 95th percentile) | -0.2376 | +0.2868 | -1.19 to +1.43 |
+| The average launch step: 90 per cent interval | -0.0490 | +0.4754 | -0.25 to +2.38 |
+
+- The interval inverts the placebo distribution: the estimate (+0.2378) less the 95th percentile, to the estimate less the 5th.
+- It needs one assumption: without a launch step, the launch months would have behaved like the same months of the earlier years.
+- It agrees with the sealed p of 0.0835 (one-sided, line 0.05): the estimate is below the 95th percentile, and the interval includes zero.
+
 ## What the result can bear (THESIS section 7, verbatim)
 
 > The design leans toward finding nothing. It sees only a step in the launch month and the next, while vouchers are spent over as long as 18 months; row 1.11.3 includes food courts and coffee shops, and not every stall in it takes the vouchers; and a rise that also lifted restaurant and fast-food prices is differenced away. So "held" is weak evidence that vouchers leave hawker prices alone: it says no average launch step of 0.5 percentage points at the five launches, not no effect. "Failed" is the stronger result, and even then the index shows a step in the same months, not its cause. T4 is weaker still: one January can only show a step large enough to beat every January from 2006 to 2021. And no test here can see a slow rise spread over the months in which vouchers are spent, or a lasting shift since 2021 that every tranche shares. One case leans the other way: a steady rise of the gap after 2021 that has nothing to do with launches shows in every window, so T2 can fail with no launch step. A5 measures this; it is printed beside T2.
@@ -136,8 +149,9 @@ T2's result under each specification is in `out/alternatives.csv`; it is NOT SCO
 
 ```
 python3 -m pip install -r cdc/requirements.txt
-bash cdc/run_all.sh          # synthetic suite, sealed steps 10 to 12, manifest check
-python3 cdc/13_results.py    # this file, out/t4_line.csv, out/placebo_windows.csv, the chart, CHECKSUMS.md5
+bash cdc/run_all.sh                    # synthetic suite, sealed steps 10 to 12, manifest check
+python3 cdc/15_exploratory_range.py    # out/exploratory_range.csv (exploratory, scores nothing)
+python3 cdc/13_results.py              # this file, out/t4_line.csv, out/placebo_windows.csv, the chart, CHECKSUMS.md5
 ```
 
 An independent rebuild from THESIS.md, ALTERNATIVES.md, events.csv and the raw files alone, written without sight of these scripts and hashed before this pipeline was run on 8 December 2026, gave the same controls, verdicts, alternative counts, title and sentences. A few secondary figures differ slightly, because the sealed text allows two ways to scale an earlier pace and to read a percentile: C2's mean excess (1.398 here, 1.376 there), A5's figures, and A5's line for T4. No result changes.

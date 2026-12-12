@@ -1,8 +1,9 @@
 """
 13_results.py -- RESULTS.md, T4's line and the one chart, from out/ only.
 
-  bash cdc/run_all.sh          (the sealed steps 10 to 12 write out/)
-  python3 cdc/13_results.py    (this file)
+  bash cdc/run_all.sh                    (the sealed steps 10 to 12 write out/)
+  python3 cdc/15_exploratory_range.py    (12 December 2026: out/exploratory_range.csv)
+  python3 cdc/13_results.py              (this file)
 
 Written after the seal and after the data was opened (9 December 2026). It is
 not in SEAL_MANIFEST.md and changes no sealed file. It computes no test: every
@@ -359,6 +360,29 @@ def results(tests, alts, launches, head, t4rows, t4lines, events):
              "in no scored test and are used once, in control C2. `out/placebo_windows.csv` lists, for each T1 launch "
              "month, the same window in every placebo year (the open dots in `figs/cdc_chart1_launches.svg`).")
     o.append("")
+    # Added 12 December 2026, after the data was opened (THESIS_ADDENDUM.md, item 1).
+    rng = {r["range"]: r for r in read("exploratory_range.csv")}
+    avg, step = rng["placebo_average"], rng["launch_step"]
+    o.append("## Added after the data was opened: an exploratory range, which scores nothing (`out/exploratory_range.csv`)")
+    o.append("")
+    o.append("Written by `15_exploratory_range.py` on 12 December 2026 (`THESIS_ADDENDUM.md`, item 1). It is not sealed, "
+             "it changes no test, line or verdict, and it covers only the five launches outside January. It reads the "
+             f"same {avg['draws']} placebo averages that T1 and T2 are set against, every one counted.")
+    o.append("")
+    o.append("| | From, pp | To, pp | On a S$5 plate, cents |")
+    o.append("|---|---|---|---|")
+    for label, x in (("Earlier years: the middle 90 per cent of averages of five (5th to 95th percentile)", avg),
+                     ("The average launch step: 90 per cent interval", step)):
+        o.append(f"| {label} | {float(x['low_pp']):+.4f} | {float(x['high_pp']):+.4f} | "
+                 f"{float(x['low_cents_s5']):+.2f} to {float(x['high_cents_s5']):+.2f} |")
+    o.append("")
+    o.append(f"- The interval inverts the placebo distribution: the estimate ({float(step['estimate_pp']):+.4f}) less the "
+             f"95th percentile, to the estimate less the 5th.")
+    o.append("- It needs one assumption: without a launch step, the launch months would have behaved like the same "
+             "months of the earlier years.")
+    o.append(f"- It agrees with the sealed p of {t['T2']['value']} (one-sided, line 0.05): the estimate is below the 95th "
+             "percentile, and the interval includes zero.")
+    o.append("")
     o.append("## What the result can bear (THESIS section 7, verbatim)")
     o.append("")
     thesis = (HERE / "THESIS.md").read_text(encoding="utf-8")
@@ -369,8 +393,9 @@ def results(tests, alts, launches, head, t4rows, t4lines, events):
     o.append("")
     o.append("```")
     o.append("python3 -m pip install -r cdc/requirements.txt")
-    o.append("bash cdc/run_all.sh          # synthetic suite, sealed steps 10 to 12, manifest check")
-    o.append("python3 cdc/13_results.py    # this file, out/t4_line.csv, out/placebo_windows.csv, the chart, CHECKSUMS.md5")
+    o.append("bash cdc/run_all.sh                    # synthetic suite, sealed steps 10 to 12, manifest check")
+    o.append("python3 cdc/15_exploratory_range.py    # out/exploratory_range.csv (exploratory, scores nothing)")
+    o.append("python3 cdc/13_results.py              # this file, out/t4_line.csv, out/placebo_windows.csv, the chart, CHECKSUMS.md5")
     o.append("```")
     o.append("")
     # The rebuild's own C2 figure (its report, 8 December 2026); this run's is read from out/tests.csv.
