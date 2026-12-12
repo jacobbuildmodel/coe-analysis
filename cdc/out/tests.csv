@@ -1,0 +1,7 @@
+id,statistic,value,line,result,note
+C1,"rank-sum p, electricity, revision months above other months",0.0000,p < 0.05,PASS,"47 revision months, 94 other months"
+C2,"placebo p, restaurant rows, January 2023 and 2024, less earlier pace",0.0044,p < 0.05,PASS,mean excess +1.398 pp; placebo draws 225 (exact)
+T1,"mean excess, pp",0.2378,below 0.5,HOLDS,scored; S +0.238 pp; p 0.0835; q95 +0.287; gate D detection 0.929; smallest step seen 4 times in 5 0.415 pp; placebo draws 1336336 (exact); launches 5
+T2,placebo p of the mean excess,0.0835,p >= 0.05,HOLDS,"scored; S +0.238 pp; p 0.0835; q95 +0.287; gate D detection 0.929; smallest step seen 4 times in 5 0.415 pp; placebo draws 1336336 (exact); launches 5; A5 beside T2 (each window less its own earlier pace; reported, not scored): S +0.221 pp; p 0.0709"
+T3,"mean excess, pp",0.0853,below 0.5,NOT SCORED,gate D: cannot see a 0.5 pp step; S +0.085 pp; p 0.3580; q95 +0.498; gate D detection 0.453; smallest step seen 4 times in 5 0.706 pp; placebo draws 256 (exact); launches 2
+T4,,,,PENDING,launch window not published yet

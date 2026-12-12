@@ -1,0 +1,14 @@
+id,kind,role,window,change_pct,excess_pp,placebo_years
+V1,cdc_voucher,T1_T2,2021-11 to 2022-01,0.2720,0.6172,16
+V2,cdc_voucher,T1_T2,2022-04 to 2022-06,0.4615,0.2619,17
+V3,cdc_voucher,excluded_gst,2022-12 to 2023-02,-1.1301,-1.0834,16
+V4,cdc_voucher,excluded_gst,2023-12 to 2024-02,-1.0232,-0.9766,16
+V5,cdc_voucher,T1_T2,2024-05 to 2024-07,-0.0364,-0.0649,17
+V6,cdc_voucher,T3,2024-12 to 2025-02,0.1825,0.2292,16
+V7,cdc_voucher,T1_T2,2025-04 to 2025-06,0.1942,-0.0055,17
+V8,cdc_voucher,T3,2025-12 to 2026-02,-0.1052,-0.0586,16
+V9,cdc_voucher,T1_T2,2026-05 to 2026-07,0.4089,0.3804,17
+V10,cdc_voucher,T4,2026-12 to 2027-02,,,
+S1,sg60_voucher,descriptive,2025-06 to 2025-08,-0.0452,-0.0039,17
+K1,cash_payout,descriptive,2024-08 to 2024-10,-0.6528,-0.5773,17
+K2,cash_payout,descriptive,2026-08 to 2026-10,-0.2766,-0.2011,17
