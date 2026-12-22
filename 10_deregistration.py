@@ -7,9 +7,10 @@ so supply is not independent of the thing it is supposed to identify.
 
 CORRECTED 22 December 2026. The first version grouped exercises by calendar
 quarter (January, April, July, October). LTA's bidding periods do not start in
-those months. They start in February, May, August and November, and before 2014
-they ran for six months. So most of what the first version called "inside one
-announcement" crossed an announcement, and its two results are withdrawn:
+those months. They start in February, May, August and November (February and
+August while periods ran six months, August 2010 to January 2014). A new
+announcement therefore lands in the middle of a calendar quarter, and the first
+version counted its jump as movement inside one. Its two results are withdrawn:
 
     withdrawn: 83% of Category A quota movement is inside one announcement
     withdrawn: beta is -0.153 comparing only quotas published together

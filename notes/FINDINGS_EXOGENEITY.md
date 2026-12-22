@@ -10,7 +10,8 @@ thing it is meant to identify.
 
 The first version grouped bidding exercises by calendar quarter. LTA's bidding periods do not
 follow it. They start in February, May, August and November, and from August 2010 to January
-2014 they lasted six months. `quota_periods.csv` lists every period, its announcement date
+2014 they lasted six months. So a new announcement lands in the middle of a calendar quarter,
+and its jump was counted as movement inside one announcement. `quota_periods.csv` lists every period, its announcement date
 and its source.
 
 Withdrawn, for Category A:
