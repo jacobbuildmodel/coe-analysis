@@ -1,0 +1,63 @@
+first_month,first_exercise,period,announced,monthly_A,monthly_B,monthly_C,monthly_D,monthly_E,note,source
+2010-01,1,2010-01,,2294,1370,331,727,1163,period began October 2009; the data file starts in January 2010,"LTA annex, April to July 2010 (names the earlier period, October 2009 to March 2010)"
+2010-04,1,2010-04,2010-03,1395,1099,352,672,720,,"LTA annex, April to July 2010; new system announced in Parliament on 11 March 2010 (press)"
+2010-08,1,2010-08,2010-07-12,1195,958,409,664,618,,press (sbr.com.sg)
+2011-02,1,2011-02,2011-01,1020,847,551,651,659,,"press (oneshift.com, sgcarmart.com, 12 January 2011)"
+2011-08,1,2011-08,2011-07-15,1096,706,483,775,661,,LTA release as reprinted at carsandstars.com.sg
+2012-02,1,2012-02,2012-01,1239,699,319,820,617,,month named in the July 2011 release
+2012-08,1,2012-08,2012-07-13,786,701,360,894,485,,press (sgcarmart.com)
+2013-02,1,2013-02,2013-01,667,605,451,1012,476,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2013/1/2/certificate-of-entitlement-coe-quota-for-february-2013-to-july-2013.html
+2013-08,1,2013-08,2013-07,728,746,514,961,522,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2013/7/2/certificate-of-entitlement-coe-quota-for-august-2013-to-january-2014.html
+2014-02,1,2014-02,2014-01-14,717,701,524,719,382,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2014/1/2/certificate-of-entitlement-coe-quota-for-february-to-april-2014.html
+2014-05,1,2014-05,2014-04,1011,966,770,686,586,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2014/4/2/certificate-of-entitlement-quota-for-may-to-july-2014.html
+2014-08,1,2014-08,2014-07,1143,1010,515,631,478,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2014/7/2/certificate-of-entitlement-coe-quota-for-august-to-october-2014.html
+2014-11,1,2014-11,2014-10,1396,1138,282,634,527,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2014/10/2/certificate-of-entitlement-coe-quota-for-november-2014-to-january-2015.html
+2015-02,1,2015-02,2015-01,1973,1444,369,570,349,,LTA annex
+2015-05,1,2015-05,2015-04-16,2853,1856,736,653,539,,LTA annex
+2015-08,1,2015-08,2015-07-13,3373,2112,364,710,722,,LTA annex
+2015-11,1,2015-11,2015-10-15,3313,2049,481,654,720,,LTA annex
+2016-02,1,2016-02,2016-01-14,4057,2417,324,713,892,,LTA annex
+2016-05,1,2016-05,2016-04-15,4433,2924,456,794,1027,,LTA annex
+2016-08,1,2016-08,2016-07,4016,2672,350,718,857,,LTA annex
+2016-11,1,2016-11,2016-10-12,3688,2486,361,741,799,,LTA annex
+2017-02,1,2017-02,2017-01,4104,2714,322,692,963,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/1/2/certificate-of-entitlement-coe-quota-for-february-2017-to-april-2017.html
+2017-05,1,2017-05,2017-04,3797,2641,2168,907,1055,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/4/2/certificate-of-entitlement-coe-quota-for-may-2017-to-july-2017.html
+2017-08,1,2017-08,2017-07-12,,,,,,category figures not retrieved,https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/7/2/certificate-of-entitlement-coe-quota-for-august-2017-to-october-2017.html
+2017-11,1,2017-11,2017-10-23,,,,,,category figures not retrieved,https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/10/2/certificate-of-entitlement-quota-for-november-2017-to-january-2018-and-vehicle-growth-rate-from-february-2018.html
+2018-02,1,2018-02,2018-01-18,,,,,,category figures not retrieved,https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/1/2/certificate-of-entitlement-quota-for-february-2018-to-april-2018.html
+2018-05,1,2018-05,2018-04-19,,,,,,category figures not retrieved,https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/4/2/certificate-of-entitlement-quota-for-may-2018-to-july-2018.html
+2018-08,1,2018-08,2018-07-12,3328,2529,674,1639,1055,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/7/2/certificate-of-entitlement-quota-for-august-2018-to-october-2018.html
+2018-11,1,2018-11,2018-10-18,3631,2471,658,2207,1079,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/10/2/certificate-of-entitlement-quota-for-november-2018-to-january-2019.html
+2019-02,1,2019-02,2019-01-24,3300,2399,608,1651,794,,LTA annex
+2019-05,1,2019-05,2019-04-18,2848,2278,779,1794,749,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2019/4/2/certificate-of-entitlement-quota-for-may-2019-to-july-2019.html
+2019-08,1,2019-08,2019-07-18,2112,2083,566,1477,709,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2019/7/2/certificate-of-entitlement-quota-for-august-2019-to-october-2019.html
+2019-11,1,2019-11,2019-10-14,2036,2023,635,1382,754,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2019/10/1/coe_quota_for_nov2019-jan2020.html
+2020-02,1,2020-02,2020-01-14,1945,1966,629,1155,655,bidding suspended April to June 2020,https://www.lta.gov.sg/content/ltagov/en/newsroom/2020/1/news-releases/certificate-of-entitlement-quota-for-february-2020-to-april-2020.html
+2020-07,1,2020-07,2020-06-18,2568,2581,978,1727,883,one month,https://www.lta.gov.sg/content/ltagov/en/newsroom/2020/6/news-releases/resumption-of-coe-bidding-exercises-from-6-july.html
+2020-08,1,2020-08,2020-07-25,1967,1729,674,934,903,October lower than August and September; a schedule published on 18 June 2020 spread fewer returned certificates over October 2020 onwards; figures are the three-month average,https://www.lta.gov.sg/content/ltagov/en/newsroom/2020/7/news-releases/certificate-of-entitlement-quota-for-august-2020-to-october-2020.html
+2020-11,1,2020-11,2020-10-13,1925,2014,735,1049,926,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2020/10/news-releases/Certificate_of_entitlement_quota_for_Nov20_to_Jan21.html
+2021-02,1,2021-02,2021-01-13,1766,1883,511,1083,592,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2021/1/news-releases/certificate-of-entitlement-quota-for-february-2021-to-april-2021.html
+2021-05,1,2021-05,2021-04-15,1657,1618,314,1228,517,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2021/4/news-releases/COE_quota_for_May_to_Jul_21.html
+2021-08,1,2021-08,2021-07-14,1605,1541,230,889,394,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2021/7/news-releases/coe-quota-aug-2021-oct-2021.html
+2021-11,1,2021-11,2021-10-15,1063,1173,180,822,290,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2021/10/news-releases/COE_quota_for_Nov21_to_Jan_22.html
+2022-02,1,2022-02,2022-01-14,1062,1099,152,809,360,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2022/1/news-releases/COE_quota_for_Feb22_to_Apr22.html
+2022-05,1,2022-05,2022-04-14,1224,1053,205,1121,379,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2022/4/news-releases/certificate-of-entitlement-quota-for-may-2022-to-july-2022.html
+2022-08,1,2022-08,2022-07-22,1086,939,166,1008,327,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2022/7/news-releases/certificate-of-entitlement-quota-for-august-2022-to-october-2022.html
+2022-11,1,2022-11,2022-10-14,915,817,137,880,291,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2022/10/news-releases/COE_quota_for_Nov22_to_Jan23.html
+2023-02,1,2023-02,2023-01-20,1010,860,86,929,259,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2023/1/news-releases/certificate-of-entitlement-quota-for-february-2023-to-april-2023.html
+2023-05,1,2023-05,2023-04-21,932,789,137,1085,248,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2023/4/news-releases/coe_quota_for_May23-Jul23.html
+2023-05,2,2023-05,2023-05-08,1156,907,137,1085,248,"raised part-way: Categories A and B, from the second May exercise",https://www.lta.gov.sg/content/ltagov/en/newsroom/2023/5/news-releases/one-time_adjustment_to_reduce_volatility.html
+2023-08,1,2023-08,2023-07-14,1261.7,938.7,228,985.7,259,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2023/7/news-releases/COEs_quota_for_Aug23_to_Oct23.html
+2023-10,1,2023-08,2023-09-29,1561.7,938.7,228,985.7,259,raised part-way: 300 more Category A certificates for October,https://www.lta.gov.sg/content/ltagov/en/newsroom/2023/9/news-releases/additional-adjustments-to-coe-category-a.html
+2023-11,1,2023-11,2023-11-03,1837.7,1266.7,376.3,1035,280.3,first announced 13 October 2023; raised 3 November 2023 before this bidding began,https://www.lta.gov.sg/content/ltagov/en/newsroom/2023/11/news-releases/further_increases_in_coe_quota.html
+2024-02,1,2024-02,2024-01-29,1869.7,1298.3,390,1035,309.3,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/1/news-releases/coe_quota_for_feb24_to_apr24.html
+2024-05,1,2024-05,2024-04-24,1925,1314.7,410.7,1035,349.3,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/4/news-releases/certificate-of-entitlement--coes--quota-for-may-2024-to-july-202.html
+2024-08,1,2024-08,2024-07-23,1954.7,1326.7,433,1035,345,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/7/news-releases/COEs_quota_for_Aug24-Oct24.html
+2024-11,1,2024-11,2024-10-04,2063.3,1353.3,469,1035,357.3,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/10/news-releases/certificate-of-entitlement--coes--quota-for-november-2024-to-jan.html
+2025-02,1,2025-02,2025-01-16,2276,1488.3,516,1035,395.7,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/1/news-releases/coe_quota_for_feb25_to_apr25.html
+2025-05,1,2025-05,2025-04-16,2503.7,1563,541.7,1066,403,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/4/news-releases/COE_quota_May-Jul25.html
+2025-08,1,2025-08,2025-07-28,2528.7,1579,547.3,1066,512.7,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/7/news-releases/COE_quota_Aug-Oct25.html
+2025-11,1,2025-11,2025-10-24,2554,1594.3,564,1066,549.7,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/10/news-releases/coe_quota_Nov25-Jan26.html
+2026-02,1,2026-02,2026-01-22,2528.3,1621.3,580.7,1066,478.3,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/1/news-releases/coe_quota_feb26-apr26.html
+2026-05,1,2026-05,2026-04-24,2478,1735,580.7,1048.3,508.7,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/4/news-releases/certificate-of-entitlement--coes--quota-for-may-2026-to-july-202.html
+2026-08,1,2026-08,2026-07-24,2378,1842.3,612,1021.7,507.7,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/7/news-releases/coe_quota_aug26-oct26.html
