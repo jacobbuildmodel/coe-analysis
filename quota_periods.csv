@@ -6,9 +6,9 @@ first_month,first_exercise,period,announced,monthly_A,monthly_B,monthly_C,monthl
 2011-08,1,2011-08,2011-07-15,1096,706,483,775,661,,LTA release as reprinted at carsandstars.com.sg
 2012-02,1,2012-02,2012-01,1239,699,319,820,617,,month named in the July 2011 release
 2012-08,1,2012-08,2012-07-13,786,701,360,894,485,,press (sgcarmart.com)
-2013-02,1,2013-02,2013-01,667,605,451,1012,476,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2013/1/2/certificate-of-entitlement-coe-quota-for-february-2013-to-july-2013.html
+2013-02,1,2013-02,2013-01,667,605,451,1012,476,,"LTA annex, page 83"
 2013-08,1,2013-08,2013-07,728,746,514,961,522,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2013/7/2/certificate-of-entitlement-coe-quota-for-august-2013-to-january-2014.html
-2014-02,1,2014-02,2014-01-14,717,701,524,719,382,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2014/1/2/certificate-of-entitlement-coe-quota-for-february-to-april-2014.html
+2014-02,1,2014-02,2014-01-14,717,701,524,719,382,,"LTA annex, page 80; announcement date from press (theonlinecitizen.com, 14 January 2014)"
 2014-05,1,2014-05,2014-04,1011,966,770,686,586,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2014/4/2/certificate-of-entitlement-quota-for-may-to-july-2014.html
 2014-08,1,2014-08,2014-07,1143,1010,515,631,478,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2014/7/2/certificate-of-entitlement-coe-quota-for-august-to-october-2014.html
 2014-11,1,2014-11,2014-10,1396,1138,282,634,527,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2014/10/2/certificate-of-entitlement-coe-quota-for-november-2014-to-january-2015.html
@@ -22,10 +22,10 @@ first_month,first_exercise,period,announced,monthly_A,monthly_B,monthly_C,monthl
 2016-11,1,2016-11,2016-10-12,3688,2486,361,741,799,,LTA annex
 2017-02,1,2017-02,2017-01,4104,2714,322,692,963,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/1/2/certificate-of-entitlement-coe-quota-for-february-2017-to-april-2017.html
 2017-05,1,2017-05,2017-04,3797,2641,2168,907,1055,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/4/2/certificate-of-entitlement-coe-quota-for-may-2017-to-july-2017.html
-2017-08,1,2017-08,2017-07-12,,,,,,category figures not retrieved,https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/7/2/certificate-of-entitlement-coe-quota-for-august-2017-to-october-2017.html
-2017-11,1,2017-11,2017-10-23,,,,,,category figures not retrieved,https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/10/2/certificate-of-entitlement-quota-for-november-2017-to-january-2018-and-vehicle-growth-rate-from-february-2018.html
-2018-02,1,2018-02,2018-01-18,,,,,,category figures not retrieved,https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/1/2/certificate-of-entitlement-quota-for-february-2018-to-april-2018.html
-2018-05,1,2018-05,2018-04-19,,,,,,category figures not retrieved,https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/4/2/certificate-of-entitlement-quota-for-may-2018-to-july-2018.html
+2017-08,1,2017-08,2017-07-12,3630,2570,888,954,1080,"category figures from the LTA annex, page 66 (a scanned page)",https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/7/2/certificate-of-entitlement-coe-quota-for-august-2017-to-october-2017.html
+2017-11,1,2017-11,2017-10-23,3360,2748,485,1017,1025,"category figures from the LTA annex, page 65 (a scanned page)",https://www.lta.gov.sg/content/ltagov/en/newsroom/2017/10/2/certificate-of-entitlement-quota-for-november-2017-to-january-2018-and-vehicle-growth-rate-from-february-2018.html
+2018-02,1,2018-02,2018-01-18,3115,2779,493,1025,1132,"category figures from the LTA annex, page 64 (a scanned page)",https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/1/2/certificate-of-entitlement-quota-for-february-2018-to-april-2018.html
+2018-05,1,2018-05,2018-04-19,2867,2559,610,1053,1113,"category figures from the LTA annex, page 63 (a scanned page)",https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/4/2/certificate-of-entitlement-quota-for-may-2018-to-july-2018.html
 2018-08,1,2018-08,2018-07-12,3328,2529,674,1639,1055,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/7/2/certificate-of-entitlement-quota-for-august-2018-to-october-2018.html
 2018-11,1,2018-11,2018-10-18,3631,2471,658,2207,1079,,https://www.lta.gov.sg/content/ltagov/en/newsroom/2018/10/2/certificate-of-entitlement-quota-for-november-2018-to-january-2019.html
 2019-02,1,2019-02,2019-01-24,3300,2399,608,1651,794,,LTA annex

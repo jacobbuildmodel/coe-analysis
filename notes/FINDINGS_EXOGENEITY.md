@@ -67,7 +67,9 @@ Ignoring the two part-way raises gives 14%, 15%, 13%, 30% and 30%.
 
 What does move inside an announcement is certificates left unused at one exercise, which
 return to the quota two exercises later. Take those out and the remainder equals LTA's
-announced half-month quota to within two certificates in 99% to 100% of exercises. Those
+announced half-month quota to within two certificates in 99% to 100% of the 385 exercises
+checked. August to October 2020 is left out, because LTA set October lower than the two months
+before it; with it in, Category D is 97%. Those
 certificates depend on how earlier bids fell, so they are not a clean experiment either.
 
 ---

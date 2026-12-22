@@ -127,7 +127,7 @@ source file changed upstream.
 |---|---|
 | `raw.csv` | `7b68a001709821c71ece5b8ed209d4d3` |
 | `analysis.csv` | `4480189cd99b4514885185843ac5f2cc` |
-| `quota_periods.csv` | `98593d145d1a10e22acec141fade216b` |
+| `quota_periods.csv` | `45ca0d487f12d7e7bd443df74f6c24a0` |
 
 If `analysis.csv` matches, everything downstream will. The four SVGs in `figs/` are also
 committed, so a rebuild can be diffed against them directly.
@@ -163,8 +163,8 @@ change alone predicts a fall of 13.6%. Cutting premiums 10% would take about 41%
 certificates.
 
 **Corrected 22 December 2026.** Script `10` used to group exercises by calendar quarter, but
-LTA's quota periods start in February, May, August and November, and ran for six months
-before 2014. Two results are withdrawn: that 83% of Category A quota movement falls inside
+LTA's quota periods start in February, May, August and November (February and August while
+they ran for six months, August 2010 to January 2014). Two results are withdrawn: that 83% of Category A quota movement falls inside
 one announcement (it is 10%), and that beta is -0.153 comparing only quotas published
 together. The 99% figure rested on that beta and is withdrawn with it. No other script used
 the grouping. `notes/FINDINGS_EXOGENEITY.md` has the corrected account.
