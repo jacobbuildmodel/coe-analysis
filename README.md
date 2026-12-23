@@ -24,7 +24,9 @@ article, then where its code is.
 
 Running the scripts in the order below reproduces every figure in the first three articles,
 including all five SVGs (four in `figs/`, one in `win-rate/figs/`), from the raw file as downloaded. Nothing is hand-entered downstream
-of `raw.csv`. The later pieces sit in their own folders.
+of `raw.csv`, with one exception added on 22 December 2026: `quota_periods.csv`, LTA's
+bidding periods and announced quotas typed from its announcements, which only
+`10_deregistration.py` reads. The later pieces sit in their own folders.
 
 ---
 
@@ -103,7 +105,7 @@ Or one at a time, in this order. Every script reads and writes in the working di
 | `07_av_benchmark.py` | Converts the estimated slope into the demand shift an autonomous-vehicle scenario would need | `analysis.csv` | stdout |
 | `08_bidding_round.py` | First against second bidding exercise within a month. Fifteen sections including a drift test, a simulation placebo and an out-of-sample rule test. | `analysis.csv` | stdout |
 | `09_figures.py` | Builds all four published SVGs | `analysis.csv` | `figs/*.svg` |
-| `10_deregistration.py` | Whether the quota is exogenous. Variance decomposition, lagged-price tests, quarter fixed effects, and a bound on how large the bias would have to be. | `analysis.csv` | stdout |
+| `10_deregistration.py` | Whether the quota is exogenous. Variance decomposition by LTA announcement, lagged-price tests, announcement fixed effects, and a bound on how large the bias would have to be. Corrected 22 December 2026. | `analysis.csv`, `quota_periods.csv` | stdout |
 
 `02` must run before anything numbered higher. `03` through `10` are independent of each
 other and can run in any order.
@@ -125,6 +127,7 @@ source file changed upstream.
 |---|---|
 | `raw.csv` | `7b68a001709821c71ece5b8ed209d4d3` |
 | `analysis.csv` | `4480189cd99b4514885185843ac5f2cc` |
+| `quota_periods.csv` | `45ca0d487f12d7e7bd443df74f6c24a0` |
 
 If `analysis.csv` matches, everything downstream will. The four SVGs in `figs/` are also
 committed, so a rebuild can be diffed against them directly.
@@ -157,7 +160,14 @@ not a measurement of anything.
 
 The decomposition, Category A, 2010 to 2026: quota up 62%, premium up 287%, and the quota
 change alone predicts a fall of 13.6%. Cutting premiums 10% would take about 41% more
-certificates, or closer to 99% under the quarter fixed-effects specification in `10`.
+certificates.
+
+**Corrected 22 December 2026.** Script `10` used to group exercises by calendar quarter, but
+LTA's quota periods start in February, May, August and November (February and August while
+they ran for six months, August 2010 to January 2014). Two results are withdrawn: that 83% of Category A quota movement falls inside
+one announcement (it is 10%), and that beta is -0.153 comparing only quotas published
+together. The 99% figure rested on that beta and is withdrawn with it. No other script used
+the grouping. `notes/FINDINGS_EXOGENEITY.md` has the corrected account.
 
 Fuller write-ups of what was tested, including the tests that found nothing, are in `notes/`.
 
