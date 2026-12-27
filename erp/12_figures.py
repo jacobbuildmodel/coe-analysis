@@ -79,7 +79,7 @@ def chart1(t, tests):
          f'aria-label="{alt}">', STYLE,
          f'<rect x="0" y="0" width="{W}" height="{H}" fill="{SURF}"/>']
 
-    text(s, 12, 24, "Roads filled up; peak speeds stayed", 17, INK, weight="600")
+    text(s, 12, 24, "Cars per lane rose; peak speeds stayed", 17, INK, weight="600")
     text(s, 12, 45, "near LTA's targets", 17, INK, weight="600")
     text(s, 12, 68, "Average peak-hour speed, km/h, 2004-2025,")
     text(s, 12, 86, "against LTA's target bands")
@@ -118,7 +118,7 @@ def chart1(t, tests):
         text(s, X(y), aB + 20, str(y), anchor="middle")
 
     # panel B
-    text(s, 12, bT - 16, "Cars per lane-km, 2005 = 100 (lane-km data end 2017)")
+    text(s, 12, bT - 16, "Cars per lane-km, 2005 = 100 (lane-km file ends 2017)")
     for v in (100, 125):
         s.append(f'<line x1="{L}" y1="{YB(v):.1f}" x2="{R}" y2="{YB(v):.1f}" stroke="{RULE}" stroke-width="1"/>')
         text(s, L - 6, YB(v) + 5, str(v), anchor="end")

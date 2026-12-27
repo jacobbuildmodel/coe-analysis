@@ -122,6 +122,8 @@ def build_manifest():
         w.writerow([nid, val, meaning, "11_tests.py", "erp/out/tests.csv", key])
     for nid, val, meaning, src in speeds_rows():
         w.writerow([nid, val, meaning, "11_tests.py", f"erp/{src}", "speed"])
+    w.writerow(["T3_hire_low_net", hire_low_net(), "hire and rental cars, net change over the low-premium years that "
+                "can be measured (27 December 2026)", "13_results.py", "erp/out/t3_split.csv", "hire_and_rental_change"])
     return buf.getvalue()
 
 
@@ -134,6 +136,13 @@ def speeds_rows():
                 rows.append((f"T1_art_{r['year']}", "{:g}".format(float(r["speed"])),
                              f"arterial peak speed {r['year']}, km/h", "out/t1_years.csv"))
     return rows
+
+
+def hire_low_net():
+    """Net change over the low half, falls included (THESIS_ADDENDUM.md, item 10)."""
+    with open(os.path.join(HERE, "out", "t3_split.csv"), newline="", encoding="utf-8") as f:
+        return "{:,.0f}".format(sum(float(r["hire_and_rental_change"]) for r in csv.DictReader(f)
+                                    if r["half"] == "low" and r["hire_and_rental_change"]))
 
 
 def article_numbers():
