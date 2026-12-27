@@ -6,7 +6,7 @@ pricing, low-paid wages and the exchange rate share the repository. One line per
 article, then where its code is.
 
 - [COE quota and premiums, 22 August 2026](https://jacobbuildmodel.github.io/economics/2026-08-22/)
-  Code: the numbered scripts `01_` to `10_` in this folder.
+  Code: the numbered scripts `01_` to `11_` in this folder.
 - [COE bidding-round timing, 29 August 2026](https://jacobbuildmodel.github.io/economics/2026-08-29/)
   Code: the same numbered scripts.
 - [COE win rates, 5 September 2026](https://jacobbuildmodel.github.io/economics/2026-09-05/)
@@ -106,8 +106,9 @@ Or one at a time, in this order. Every script reads and writes in the working di
 | `08_bidding_round.py` | First against second bidding exercise within a month. Fifteen sections including a drift test, a simulation placebo and an out-of-sample rule test. | `analysis.csv` | stdout |
 | `09_figures.py` | Builds all four published SVGs | `analysis.csv` | `figs/*.svg` |
 | `10_deregistration.py` | Whether the quota is exogenous. Variance decomposition by LTA announcement, lagged-price tests, announcement fixed effects, and a bound on how large the bias would have to be. Corrected 22 December 2026. | `analysis.csv`, `quota_periods.csv` | stdout |
+| `11_later_checks.py` | Checks added after publication: other start and stopping years, a trend inside each year, each category's own year effects, the direction of yearly changes. Added 27 December 2026. | `analysis.csv` | stdout |
 
-`02` must run before anything numbered higher. `03` through `10` are independent of each
+`02` must run before anything numbered higher. `03` through `11` are independent of each
 other and can run in any order.
 
 ### Later pieces
@@ -155,8 +156,8 @@ change in premium per 1% change in quota.
 | E open | -0.384 | [-0.573, -0.195] |
 
 Report beta rather than the implied elasticity. The reciprocal is unstable when beta is
-small: one first-difference run produced a confidence interval from -162 to -2.7, which is
-not a measurement of anything.
+small: one first-difference run, for Category B, produced a confidence interval from -162 to
+-2.7, which is not a measurement of anything.
 
 The decomposition, Category A, 2010 to 2026: quota up 62%, premium up 287%, and the quota
 change alone predicts a fall of 13.6%. Cutting premiums 10% would take about 41% more
@@ -168,6 +169,15 @@ they ran for six months, August 2010 to January 2014). Two results are withdrawn
 one announcement (it is 10%), and that beta is -0.153 comparing only quotas published
 together. The 99% figure rested on that beta and is withdrawn with it. No other script used
 the grouping. `notes/FINDINGS_EXOGENEITY.md` has the corrected account.
+
+**Added 27 December 2026.** A blind rebuild reproduced the numbers above and found that the page
+said more than they show. `11_later_checks.py` prints what the page now adds. The quota is up 62%
+from 2010, but it is smaller than in every year from 2005 to 2009 and from 2015 to 2019; from any
+of those years, at a beta of -0.304, it accounts for at most about a sixth of the premium's rise in
+logs. With a trend allowed inside each year, beta falls to -0.11 and cannot be told from zero. The
+gap between Categories B and A is -0.13, with an interval from -0.28 to +0.03, once each has its
+own year effects. Two notes on the first chart are corrected: 2020 had 18 exercises, and 2013 was
+an earlier peak in the premium, not one near the latest.
 
 Fuller write-ups of what was tested, including the tests that found nothing, are in `notes/`.
 
@@ -202,7 +212,7 @@ The relationship is not stable across time. Estimated within each era, beta is -
 2010 to 2013, -0.23 in 2014 to 2019, -0.43 in 2020 to 2022, and +0.14 in 2023 to 2026. The
 last of those cannot be distinguished from zero, at p = 0.25.
 
-Category E can be used for any vehicle, which links it to A and B through arbitrage.
+Category E can be used for any vehicle except a motorcycle, which links it to A and B through arbitrage.
 Treating the five categories as five independent markets overstates the precision of these
 estimates.
 
@@ -218,7 +228,7 @@ repository for the data and code.
 
 | Folder | Piece | URL | Predictions sealed |
 |---|---|---|---|
-| root (`01_` to `10_`) | COE quota and premiums, 22 August 2026 | https://jacobbuildmodel.github.io/economics/2026-08-22/ | Not sealed (written before the sealed-prediction method) |
+| root (`01_` to `11_`) | COE quota and premiums, 22 August 2026 | https://jacobbuildmodel.github.io/economics/2026-08-22/ | Not sealed (written before the sealed-prediction method) |
 | root (`01_` to `10_`) | COE bidding-round timing, 29 August 2026 | https://jacobbuildmodel.github.io/economics/2026-08-29/ | Not sealed (written before the sealed-prediction method) |
 | `win-rate/` | COE win rates, 5 September 2026 | https://jacobbuildmodel.github.io/economics/2026-09-05/ | Not sealed (written before the sealed-prediction method) |
 | `motorcycles/` | Motorcycle and car COE premiums, 12 September 2026 | https://jacobbuildmodel.github.io/economics/2026-09-12/ | Not sealed (written before the sealed-prediction method) |
