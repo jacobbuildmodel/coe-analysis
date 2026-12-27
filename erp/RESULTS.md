@@ -83,6 +83,7 @@ Result:
 - Ratio 0.890: the high-premium years were 11.0 per cent lower, beyond the 3 per cent line.
 - The E2 page's sampling error is not recorded in anything retrieved, so the below-resolution rule did not apply and T3 is scored.
 - Hire and rental cars (E3) grew by 54,736 over the high-premium years and by 5,591 over the low-premium years. The private-hire bias named at the seal therefore pushed toward PASS, not FAIL; T3 failed anyway. See THESIS_ADDENDUM.md, item 1.
+  - *Corrected 27 December 2026.* The 5,591 adds up only the low-premium years in which the number rose. It leaves out the fall of 1,603 in 2018. With that year in, the growth over the low-premium years that can be measured is **3,988** (2005 has no earlier count). The direction of the bias, the outcome of T3 and every score are unchanged. See THESIS_ADDENDUM.md, item 10.
 
 | Year | Premium (A+B mean, S$) | km per car | Half |
 |---|---|---|---|

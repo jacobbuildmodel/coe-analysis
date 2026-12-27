@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 500" role="img" aria-label="Two-panel chart. Top: average peak-hour speed on expressways and arterial roads each year from 2004 to 2025, against LTA's target bands of 45 to 65 and 20 to 30 km/h. Expressway speed stays inside its band every year. Arterial speed runs above 30 km/h in 2016 and 2023 among the scored years, and in 2020 and 2021, which are not scored. Bottom: cars per lane-kilometre, 2005 = 100, rising by about a quarter on both road types from 2005 to 2017.">
 <style>:root{--fig-ink:#0b0b0b;--fig-ink-2:#52514e;--fig-ink-3:#717171;--fig-rule:#e2e1dd;--fig-surface:#fcfcfa;--fig-subject:#2873ce;--fig-context:#707379;}@media (prefers-color-scheme: dark){:root{--fig-ink:#ffffff;--fig-ink-2:#c3c2b7;--fig-ink-3:#9a9a9a;--fig-rule:#38393a;--fig-surface:#1a1a19;--fig-subject:#3987e5;--fig-context:#93969c;}}:root[data-theme="dark"]{--fig-ink:#ffffff;--fig-ink-2:#c3c2b7;--fig-ink-3:#9a9a9a;--fig-rule:#38393a;--fig-surface:#1a1a19;--fig-subject:#3987e5;--fig-context:#93969c;}text{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}</style>
 <rect x="0" y="0" width="480" height="500" fill="var(--fig-surface,#fcfcfa)"/>
-<text x="12.0" y="24.0" font-size="17" fill="var(--fig-ink,#0b0b0b)" font-weight="600">Roads filled up; peak speeds stayed</text>
+<text x="12.0" y="24.0" font-size="17" fill="var(--fig-ink,#0b0b0b)" font-weight="600">Cars per lane rose; peak speeds stayed</text>
 <text x="12.0" y="45.0" font-size="17" fill="var(--fig-ink,#0b0b0b)" font-weight="600">near LTA's targets</text>
 <text x="12.0" y="68.0" font-size="14" fill="var(--fig-ink-3,#717171)">Average peak-hour speed, km/h, 2004-2025,</text>
 <text x="12.0" y="86.0" font-size="14" fill="var(--fig-ink-3,#717171)">against LTA's target bands</text>
@@ -30,7 +30,7 @@
 <text x="204.2" y="302.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">2015</text>
 <text x="276.1" y="302.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">2020</text>
 <text x="348.0" y="302.0" text-anchor="middle" font-size="14" fill="var(--fig-ink-3,#717171)">2025</text>
-<text x="12.0" y="334.0" font-size="14" fill="var(--fig-ink-3,#717171)">Cars per lane-km, 2005 = 100 (lane-km data end 2017)</text>
+<text x="12.0" y="334.0" font-size="14" fill="var(--fig-ink-3,#717171)">Cars per lane-km, 2005 = 100 (lane-km file ends 2017)</text>
 <line x1="46" y1="420.3" x2="348" y2="420.3" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>
 <text x="40.0" y="425.3" text-anchor="end" font-size="14" fill="var(--fig-ink-3,#717171)">100</text>
 <line x1="46" y1="361.7" x2="348" y2="361.7" stroke="var(--fig-rule,#e2e1dd)" stroke-width="1"/>

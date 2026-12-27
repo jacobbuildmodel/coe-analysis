@@ -100,3 +100,74 @@ still written AFTER results were seen:
   the data.gov.sg file (E1) has 61.4. Both are inside the 45-65 km/h band, and
   2013 is a scored expressway year for T1, so T1's expressway result is the same
   under either figure. E1 was used, as sealed. No score changes.
+
+## 27 December 2026 -- written AFTER results were seen
+
+Items 8 to 12 come from a check of the published article against its sources.
+**No prediction, confidence, outcome, score or verdict changes.** The items
+above are left as they were written; where one of them is wrong, the item below
+says so.
+
+### 8. T5 leg (b): records of ERP before 2018 do exist
+
+THESIS T5 says that annual ERP revenue and the gantry count by year do not
+exist "for most years from a primary source", and RESULTS.md repeats that leg
+(b) was "untestable, as sealed". For the gantry count that is untrue, and dated
+rates from before 2018 survive as well:
+
+- LTA DataMall, "Road Facilities", gives the number of ERP gantries for every
+  year from 1998: 33 in 1998, 48 in 2005, 69 in 2010 and 78 in every year from
+  2016 to 2025 (LTA's older file on data.gov.sg gives 77 for 2016). The file
+  inside the download is dated 28 April 2026, before the seal.
+- LTA's own rate tables survive in the Internet Archive. One, captured on 4 July
+  2012, is headed "With Effect From 1 November 2010 to 6 February 2011" and
+  gives a dollar rate for each gantry and time. LTA news releases of September
+  2005 and 30 January 2008 also open.
+- `raw/e5_nlb_erp_developments.pdf`, held here since before the seal, lists
+  dated ERP changes from 1999 to 2008. `raw/RETRIEVED.txt` says that releases
+  from before 2018 need another archived index, so the search was known to be
+  unfinished.
+
+Leg (b) was not tested; it was not untestable. No year-by-year series of rates
+has been built from these pieces. No scored test uses an ERP rate or a gantry
+count, and the verdict rule reads T1 and T2 only, so nothing scored changes.
+
+### 9. E2: the mileage figures are exact for 2005 only
+
+Item 1 says that E2's cars row is recorded to the kilometre for 2005-2009 and in
+round hundreds from 2010. That is wrong. Only 2005 is exact (20,603 for cars),
+for all six vehicle types in the file; every figure from 2006 is a round
+hundred. The change therefore falls between 2005 and 2006, inside T3's
+low-premium half, and not "one year before the high-premium half begins". Why
+the figures change is still not documented.
+
+### 10. T3: hire and rental cars over the low-premium years
+
+Item 1 and RESULTS.md give a growth of 5,591 over the seven low-premium years.
+`11_tests.py` adds up only the years in which the number rose, so the fall of
+1,603 in 2018 is left out. The net change over the low-premium years that can be
+measured is 3,988 (2005 has no earlier count). The figure for the high-premium
+years, 54,736, is not affected: the number rose in all seven. The bias still
+pushed toward PASS, and T3 still failed. `11_tests.py` and `out/` are unchanged;
+RESULTS.md carries a dated note.
+
+### 11. The speed measure LTA compares with the band
+
+Item 3 says that this is not documented in any file in `raw/`. It is, in
+`raw/e5_nlb_erp_developments.pdf`: "since July 2008, LTA has used the 85th
+percentile speed method to measure actual traffic conditions". LTA's release of
+30 January 2008 announces the change. E1, which T1 scores, is an average speed,
+so from 2008 T1 sets the band beside a different measure from the one LTA uses.
+LTA's measure is the speed that at least 85 per cent of motorists reach, so it
+is normally lower than an average. T1 was scored on E1 as sealed. LTA's 2013
+master plan says that it will continue to use the measure; whether it does
+today was not confirmed.
+
+### 12. COE premiums from 2010 were already known before the seal
+
+THESIS section 5 lists the speeds seen before the seal, and `office/SEAL.txt`
+says that no data value from E4b had been opened. Neither says that the COE
+premiums for 2010 onwards were already known: they are in `../raw.csv`, in this
+repository since 24 August 2026, and match E4b to the dollar for every year from
+2010 to 2025. The premium is an input to T3 and T4. What those tests predict,
+kilometres per car and peak speed, was not in that file.

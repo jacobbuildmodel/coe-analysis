@@ -13,7 +13,7 @@ c76beb9cefda3f5fc6be21e15e8afcfa  01b_w2a_labels.py
 069efc11c34920e7287188538edc7f85  10_load.py
 813372c48e337720a6ca63b725313d8a  11_tests.py
 9b344428c0df19de0d1aaea351df01de  11b_postresults.py
-32e4feb56d06835b070f66ffb372b274  12_figures.py
+2dae702a8808a4de5014a9242092d507  12_figures.py
 a2086450c6d15b0e7a57b1e32131e1a2  13_results.py
 6eae8b3350a866e6c67461d49d38c536  14_manifest.py
 116fda301b8e49f9b0732266626e37a3  15_reproduce.py
@@ -23,7 +23,7 @@ a2086450c6d15b0e7a57b1e32131e1a2  13_results.py
 e4954330163edccd95d28151f106008f  tests/test_pipeline.py
 8d5beaf453f7310eb14aa0df9fd56a20  THESIS.md
 10de6f3a90b4c8db26f0c18160aa9ba9  office/OCCUPATION_MAP.csv
-41cedbf755954f734cb7d1320709e427  THESIS_ADDENDUM.md
+83e4b60fbf27df1085bbe66619bc448d  THESIS_ADDENDUM.md
 9f212ddcab03e3b59aebd8c9c0970eb0  2026-10-31.md
 f3bba1d5dba088250e3a4c596cd7407c  raw/w1_ows_2009_occupation_gross.xls
 7db75259d3141c26fd70c6bb5d43b620  raw/w1_ows_2009_occupation_basic.xls
@@ -51,7 +51,7 @@ df4ea2fb55ceb1e732cde2dd34652515  raw/w1_ows_2025_occupation.xlsx
 bf37b2e2db3a02f7974847b1398b2de5  raw/RETRIEVED.txt
 
 # OUTPUTS
-26ccaf2f192e3e8650ff121e079011c8  figs/pwm_chart1_gap.svg
+aca189740c1c58d1674f3dc7a5b6a113  figs/pwm_chart1_gap.svg
 c113e282c28d65f94a6e305f779679f7  figs/pwm_chart2_pace.svg
 4e1fef76cbb10bab107045312cf66524  figs/pwm_chart3_rung.svg
 0b34e1d0df7f1714cb1c66283d26cccc  out/cpi.csv
