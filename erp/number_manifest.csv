@@ -40,3 +40,4 @@ S1_max,11.47,"total car-km peak, billion",11_tests.py,erp/out/tests.csv,S1_car_k
 S1_2018,10.77,"total car-km 2018, billion",11_tests.py,erp/out/tests.csv,S1_car_km_billion_last
 T1_art_2016,30.4,"arterial peak speed 2016, km/h",11_tests.py,erp/out/t1_years.csv,speed
 T1_art_2023,31,"arterial peak speed 2023, km/h",11_tests.py,erp/out/t1_years.csv,speed
+T3_hire_low_net,"3,988","hire and rental cars, net change over the low-premium years that can be measured (27 December 2026)",13_results.py,erp/out/t3_split.csv,hire_and_rental_change

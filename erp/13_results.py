@@ -161,6 +161,12 @@ def main():
                f"high-premium years and by {fl('T3_hire_growth_in_low_half'):,.0f} over the low-premium years. "
                "The private-hire bias named at the seal therefore pushed toward PASS, not FAIL; T3 "
                "failed anyway. See THESIS_ADDENDUM.md, item 1.")
+            chg = split.hire_and_rental_change[split.half == "low"].dropna()
+            ad(f"  - *Corrected 27 December 2026.* The {fl('T3_hire_growth_in_low_half'):,.0f} adds up only the "
+               f"low-premium years in which the number rose. It leaves out the fall of {-chg[chg < 0].sum():,.0f} in "
+               f"{chg[chg < 0].index[0]}. With that year in, the growth over the low-premium years that can be "
+               f"measured is **{chg.sum():,.0f}** (2005 has no earlier count). The direction of the bias, the "
+               "outcome of T3 and every score are unchanged. See THESIS_ADDENDUM.md, item 10.")
             ad("")
             ad("| Year | Premium (A+B mean, S$) | km per car | Half |")
             ad("|---|---|---|---|")
