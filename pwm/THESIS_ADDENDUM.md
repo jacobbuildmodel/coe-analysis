@@ -240,8 +240,10 @@ manifest and `13_results.py` prints in its own section. md5
   2016. It was older. The Acting Minister for Manpower told Parliament on
   14 March 2013 that the threshold would go to S$1,000 "from $850", from July
   2013 ([speech, paragraph 41](https://www.nas.gov.sg/archivesonline/data/pdfdoc/20130321001/cos_2013-ag_min_speech_1_%28140313%29.pdf)).
-  So a floor stood under the comparison jobs, in firms holding foreign worker
-  quota, in part of the years before the ladder as well as after it. The date
-  the S$850 began is not established here. The sealed text stays as it is. No
+  As spoken, he added that it had gone "from $650 to $850 last year", in 2012
+  ([Hansard, 14 March 2013](https://openhansard.sg/reports/budget-160), a copy
+  of the official report). So a floor stood under the comparison jobs, in firms
+  holding foreign worker quota, in years before the ladder as well as after it.
+  When the S$650 began is not established here. The sealed text stays as it is. No
   test uses these dates, and section 3 stated every lean in the direction that
   holds whether or not the floor existed then.
