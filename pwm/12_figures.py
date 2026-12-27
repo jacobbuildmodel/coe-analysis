@@ -21,7 +21,7 @@ rules are written below, before any real value was opened).
 
 
 Presentation only: nothing here computes or changes a tested number
-(THESIS_ADDENDUM.md, items 2, 3, 7 and 9). Visible text is for readers: per
+(THESIS_ADDENDUM.md, items 2, 3, 7, 9 and 11). Visible text is for readers: per
 cent (100 x (exp(x) - 1) of the log-point values in out/), no test labels.
 """
 import math
@@ -169,6 +169,26 @@ def pct(x):
 
 
 # ------------------------------------------------------------------ chart 1
+COUNT = {3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine"}
+
+
+def why_failed(T, failed):
+    """Why each job failed the design test, by rule from the sealed interval on its drift: an interval on one
+    side of zero is a drift that was already there; one that holds zero is too few years to tell (item 11)."""
+    clear, short = [], []
+    for g in failed:
+        lo, hi, n = num(T, f"T1_{g}_lo"), num(T, f"T1_{g}_hi"), num(T, f"T1_{g}_pre_junes")
+        if lo is not None and lo > 0:
+            clear.append(f"{WORKERS[g]} were already gaining before theirs")
+        elif hi is not None and hi < 0:
+            clear.append(f"{WORKERS[g]} were already falling behind before theirs")
+        else:
+            years = COUNT.get(int(n), str(int(n))) + " years are" if n is not None else "the years are"
+            short.append(f"for {WORKERS[g]}, {years} too few to tell")
+    s = "; ".join(clear + short)
+    return s[:1].upper() + s[1:]
+
+
 def title1(T):
     """The finding in plain words, by rule from the sealed outcomes."""
     passing = T.get("T1_groups_passing", "").split()
@@ -177,16 +197,16 @@ def title1(T):
     p = pct(num(T, "T2_pooled"))
     failed = [g for g in L.COVERED if g not in passing]
     if T["T2_outcome"] == "SURVIVE" and failed:
-        return (f"{names(passing)}' pay pulled about {p:.0f} per cent ahead once the ladder "
-                f"bound. For {names(failed, False)}, pay was already moving before it")
+        return (f"{names(passing)}' pay gained about {p:.0f} per cent on comparable jobs once the "
+                f"ladder bound. {why_failed(T, failed)}")
     if T["T2_outcome"] == "SURVIVE":
-        return f"After the ladders, bottom pay in covered jobs pulled about {p:.0f} per cent ahead"
+        return f"After the ladders, bottom pay in covered jobs gained about {p:.0f} per cent on comparable jobs"
     if T["T2_outcome"] == "INCONCLUSIVE":
-        return f"Covered jobs' bottom pay pulled only about {p:.0f} per cent ahead"
+        return f"Covered jobs' bottom pay gained only about {p:.0f} per cent on comparable jobs"
     below = [g for g in passing if (num(T, f"T2_{g}_est") or 0) <= 0]
     if below:
-        return f"Bottom pay did not pull ahead for {names(below, False)}"
-    return f"Bottom pay in covered jobs pulled only about {p:.0f} per cent ahead"
+        return f"Bottom pay did not gain on comparable jobs for {names(below, False)}"
+    return f"Bottom pay in covered jobs gained only about {p:.0f} per cent on comparable jobs"
 
 
 def chart1(out, figs):
@@ -198,8 +218,12 @@ def chart1(out, figs):
            "below the same mark in jobs with no ladder, in per cent, one dot per June. Dark "
            "bands: the years compared, before and after the ladder. Pale band: the transition, "
            "left out. Dashed box: 2020-21, left out. Dashed lines: the before and after "
-           "averages; look for the step between the dark bands. Grey panels failed the design "
-           "test: pay was already moving before the ladder, so their step is not read.")
+           "averages; look for the step between the dark bands.")
+    failed = [g for g in L.COVERED if g not in passing]
+    if failed:
+        why = why_failed(T, failed).replace("before theirs", "before their ladder")
+        cap += (" Grey panels failed the design test, so their step is not read: "
+                + why[0].lower() + why[1:] + ".")
     title = title1(T)
     top0 = 40 + 21 * len(textwrap.wrap(title, TITLE_CHARS))
     block = 188

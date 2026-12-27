@@ -202,3 +202,46 @@ manifest and `13_results.py` prints in its own section. md5
   32e4feb56d06835b070f66ffb372b274. `run_all.sh`:
   d167719adb1f98bc3ac1ad9c3b47c21e (item 8), new
   42fb2ead70c6a452edea0c95c4aac2c1.
+
+## 11. 12_figures.py: chart 1's title and caption said more than the data (27 December 2026)
+
+- **Why.** A blind rebuild of this piece reproduced every published number and
+  all four verdicts, and found that chart 1's words were wrong. In the
+  years compared, landscape pay did not get "ahead" of the comparison jobs: it
+  went from about 26 per cent below them, on average, to about 8 per cent
+  below. (The chart shows it above them in June 2024 and 2025, outside those
+  years.) And cleaners' pay was
+  not shown to be "already moving" before their ladder: four Junes are too few
+  to tell. That was true of security guards only.
+- **What changed.** The title and the last sentence of the caption, chosen by a
+  rule: a job that failed the design test "was already gaining" (or "falling
+  behind") if the 90 per cent interval on its drift lies on one side of zero;
+  otherwise its years "are too few to tell". The titles for outcomes that did
+  not happen say "gained on comparable jobs" where they said "ahead".
+- **No number changed.** Same `out/` files; charts 2 and 3 are byte-identical.
+- **md5.** `12_figures.py`: 32e4feb56d06835b070f66ffb372b274 (item 10), new
+  2dae702a8808a4de5014a9242092d507.
+- **Not changed.** `pwm/2026-10-31.md`, the article as first drafted here, keeps
+  its old words. The published page is the site's, and its Corrections page
+  lists what changed.
+
+## 12. Two facts corrected (27 December 2026)
+
+- **Item 5 is wrong about the June 2010 cashier line.** MOM's basic-wage table
+  for June 2010 does print a 25th percentile for code 5230: S$1,000. The title
+  there is "Cashier and ticket clerk"; the gross table and the occupation map
+  spell it "Cashiers and ticket clerk", so the loader did not match the row.
+  With the row in, the unscored "basic instead of gross" sensitivity is 0.2130,
+  where RESULTS.md prints 0.2135. Its outcome is the same. No script and no
+  output is changed for this; the main series and every scored test use gross
+  pay and are unaffected.
+- **The local qualifying salary before November 2016.** THESIS.md section 3 says
+  its start date was not found and that S$1,000 was in force by 15 November
+  2016. It was older. The Acting Minister for Manpower told Parliament on
+  14 March 2013 that the threshold would go to S$1,000 "from $850", from July
+  2013 ([speech, paragraph 41](https://www.nas.gov.sg/archivesonline/data/pdfdoc/20130321001/cos_2013-ag_min_speech_1_%28140313%29.pdf)).
+  So a floor stood under the comparison jobs, in firms holding foreign worker
+  quota, in part of the years before the ladder as well as after it. The date
+  the S$850 began is not established here. The sealed text stays as it is. No
+  test uses these dates, and section 3 stated every lean in the direction that
+  holds whether or not the floor existed then.
