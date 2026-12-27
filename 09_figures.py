@@ -251,10 +251,10 @@ def indexed():
     ad(f'<text x="{X(2013)+7:.1f}" y="{Y(340):.1f}" font-size="14" fill="{INK3}">'
        f'2013: quota at its lowest,</text>')
     ad(f'<text x="{X(2013)+7:.1f}" y="{Y(340)+16:.1f}" font-size="14" fill="{INK3}">'
-       f'premium near its peak</text>')
+       f'premium at an earlier peak</text>')
 
     ad(f'<text x="{L}" y="{h-24}" font-size="14" fill="{INK3}">'
-       f'Annual means of 24 bidding exercises per year.</text>')
+       f'Annual means of 24 bidding exercises a year (18 in 2020).</text>')
     ad(f'<text x="{L}" y="{h-8}" font-size="14" fill="{INK3}">'
        f'2026 covers 15 exercises to August.</text>')
     write("indexed.svg", s)
