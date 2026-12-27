@@ -117,8 +117,8 @@ rates from before 2018 survive as well:
 
 - LTA DataMall, "Road Facilities", gives the number of ERP gantries for every
   year from 1998: 33 in 1998, 48 in 2005, 69 in 2010 and 78 in every year from
-  2016 to 2025. The file inside the download is dated 28 April 2026, before the
-  seal.
+  2016 to 2025 (LTA's older file on data.gov.sg gives 77 for 2016). The file
+  inside the download is dated 28 April 2026, before the seal.
 - LTA's own rate tables survive in the Internet Archive. One, captured on 4 July
   2012, is headed "With Effect From 1 November 2010 to 6 February 2011" and
   gives a dollar rate for each gantry and time. LTA news releases of September
@@ -158,8 +158,10 @@ Item 3 says that this is not documented in any file in `raw/`. It is, in
 percentile speed method to measure actual traffic conditions". LTA's release of
 30 January 2008 announces the change. E1, which T1 scores, is an average speed,
 so from 2008 T1 sets the band beside a different measure from the one LTA uses.
-T1 was scored on E1 as sealed. The latest LTA document opened on this is from
-2008; whether LTA still uses the measure today was not confirmed.
+LTA's measure is the speed that at least 85 per cent of motorists reach, so it
+is normally lower than an average. T1 was scored on E1 as sealed. LTA's 2013
+master plan says that it will continue to use the measure; whether it does
+today was not confirmed.
 
 ### 12. COE premiums from 2010 were already known before the seal
 
