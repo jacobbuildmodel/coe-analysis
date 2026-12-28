@@ -1,0 +1,14 @@
+row,name,estimate,low,high,estimate_pct,low_pct,high_pct
+interval,"classical standard error, t(8)",0.2201,0.1534,0.2867,24.6147,16.5811,33.2019
+interval,"Newey-West, 1 lag, t(8)",0.2201,0.1585,0.2816,24.6147,17.1759,32.5257
+interval,"HC3, t(8)",0.2201,0.1385,0.3016,24.6147,14.8554,35.2033
+interval,placebo jobs (Conley and Taber),0.2201,0.1623,0.3200,24.6147,17.6170,37.7102
+range,lowest lower end to highest upper end,0.2201,0.1385,0.3200,24.6147,14.8554,37.7102
+placebo,C cashier,0.0462,,,4.7242,,
+placebo,C food/drink stall assistant,0.0472,,,4.8282,,
+placebo,C general office clerk,-0.0517,,,-5.0367,,
+placebo,C kitchen assistant,0.0618,,,6.3705,,
+placebo,C lorry driver,-0.0907,,,-8.6743,,
+placebo,C shop sales assistant,0.0504,,,5.1722,,
+placebo,C van driver,-0.1049,,,-9.9561,,
+placebo,C waiter,0.0418,,,4.2676,,

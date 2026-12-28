@@ -1,0 +1,17 @@
+way,measure,shortfall,under_0.05
+sealed,as sealed (T3),0.0450,yes
+b,median pay of the comparison jobs,0.0612,no
+c,basic pay instead of gross pay,0.0488,yes
+d,each comparison job left out in turn (largest of eight),0.0552,no
+e,start window June 2011-2012,0.0349,yes
+f,weighted by workers covered,0.0837,no
+g,averages of dollars instead of logs,0.0509,no
+h,"yearly trend 2010-2019, times seven",0.0450,yes
+"d, one job",without cashier,0.0552,no
+"d, one job",without food/drink stall assistant,0.0453,yes
+"d, one job",without general office clerk,0.0384,yes
+"d, one job",without kitchen assistant,0.0463,yes
+"d, one job",without lorry driver,0.0357,yes
+"d, one job",without shop sales assistant,0.0515,no
+"d, one job",without van driver,0.0351,yes
+"d, one job",without waiter,0.0521,no

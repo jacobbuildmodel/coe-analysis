@@ -247,3 +247,41 @@ manifest and `13_results.py` prints in its own section. md5
   When the S$650 began is not established here. The sealed text stays as it is. No
   test uses these dates, and section 3 stated every lean in the direction that
   holds whether or not the floor existed then.
+
+## 13. 16_later_checks.py: the wider range and seven other ways, NOT SCORED (28 December 2026, after the data was opened)
+
+- **Added after the data was opened, and after the results were published.** On
+  27 December 2026 the published article gained two results whose code was not
+  here: a wider range for landscape's gain, "about 15 to 38 per cent", and "Of
+  seven other ways of measuring" the third bet, "three keep the result". Both
+  come from the blind rebuild of that day. This script computes them from this
+  repository's own files.
+- **Command.** `python3 pwm/16_later_checks.py --check`, from the repository
+  root. It rebuilds both tables, compares them with the committed ones, and
+  stops if a figure differs from the article. Without `--check` it writes them.
+- **The range** (`later/range.csv`). The estimate is the sealed 0.2201, 24.6 per
+  cent. Four 90 per cent intervals made for ten yearly points or one treated
+  job, in per cent: classical standard error with a t distribution, 16.6 to
+  33.2; Newey-West with one lag, 17.2 to 32.5; HC3, 14.9 to 35.2; placebo jobs
+  after Conley and Taber (2011), 17.6 to 37.7. The range takes the lowest lower
+  end and the highest upper end. The sealed interval, 17.1 to 32.6, stands as T2's.
+- **The seven ways** (`later/pace.csv`), each against the sealed line of 0.05.
+  They were written down on 27 December 2026 before any was run.
+
+  | Way | Shortfall | Under 0.05 |
+  |---|---|---|
+  | Median pay of the comparison jobs | 0.0612 | no |
+  | Basic pay instead of gross pay | 0.0488 | yes |
+  | Each comparison job left out in turn, largest of eight (five of the eight pass) | 0.0552 | no |
+  | Start window June 2011-2012 | 0.0349 | yes |
+  | Weighted by workers covered | 0.0837 | no |
+  | Averages of dollars instead of logs | 0.0509 | no |
+  | Yearly trend 2010-2019, times seven | 0.0450 | yes |
+
+- **One value read here from `raw/`.** The basic-pay way uses the June 2010
+  cashier row that `10_load.py` does not match (item 12), S$1,000 at the 25th
+  percentile. No other line uses it.
+- **No rule changed.** T2 and T3 stay as sealed. No script, output or score listed
+  in `SEAL_MANIFEST.md` or in the items above is changed. For that reason
+  `pwm/run_all.sh` and `14_manifest.py` do not know this script: its checksums are
+  in `later/CHECKSUMS.md5`, and the repository's own `run_all.sh` runs it.
