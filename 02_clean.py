@@ -19,7 +19,7 @@ for c in ["quota","bids_success","bids_received","premium"]:
     df[c] = pd.to_numeric(df[c].astype(str).str.replace(",","",regex=False), errors="raise")
 
 # 2. CORRECTION 1 -- 2010-01 exercise 2, Category D premium.
-#    LTA records 20090, which is byte-identical to Category C's premium in the
+#    raw.csv records 20090, which is byte-identical to Category C's premium in the
 #    same exercise. Motorcycle premiums were 889 immediately before and 852
 #    immediately after. Published result for 20 Jan 2010: $852.
 m1 = (df.month=="2010-01") & (df.bidding_no==2) & (df.vehicle_class=="Category D")
@@ -27,8 +27,8 @@ assert df.loc[m1,"premium"].iloc[0] in (20090, 852)
 df.loc[m1,"premium"] = 852
 
 # 3. CORRECTION 2 -- 2010-02 exercise 1, Category B quota.
-#    LTA records 1154, identical to Category A's quota in the same exercise, and
-#    ~1.7x Cat B's quota in adjacent exercises. It also produces the dataset's only
+#    raw.csv records 1154, identical to Category A's quota in the same exercise, and
+#    ~1.7x Cat B's quota in adjacent exercises. It also produces raw.csv's only
 #    "undersubscribed" observation (930 bids for 1154 certificates), which cannot
 #    happen in a market clearing above the reserve. Published figure: 693.
 m2 = (df.month=="2010-02") & (df.bidding_no==1) & (df.vehicle_class=="Category B")
