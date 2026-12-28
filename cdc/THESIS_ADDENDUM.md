@@ -17,3 +17,13 @@ not applied to the scoring.
 - **Why:** the seal fixed a line and a p-value, and no range.
 - **What it changes:** nothing sealed. No test, line, verdict, confidence, title or
   sentence, and no score. No range is computed for the January launches.
+
+## 2. The script that writes the results file (added 9 December 2026, listed here 28 December 2026)
+
+- **Added:** `13_results.py`, in commit ccc4c49 on 9 December 2026, after the data
+  was opened. It was not in `SEAL_MANIFEST.md`, and this file should have said so
+  that day.
+- **What it does:** it writes RESULTS.md, the chart, and `out/t4_line.csv`, which
+  works out T4's line by the rule in THESIS.md section 6.
+- **What it changes:** nothing sealed. The scripts that score T1 to T3 are in the
+  manifest and unchanged. T4's rule was sealed; its number follows from the rule.
