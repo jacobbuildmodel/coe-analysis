@@ -257,7 +257,7 @@ manifest and `13_results.py` prints in its own section. md5
   come from the blind rebuild of that day. This script computes them from this
   repository's own files.
 - **Command.** `python3 pwm/16_later_checks.py --check`, from the repository
-  root. It rebuilds both tables, compares them with the committed ones, and
+  root. It rebuilds its tables, compares them with the committed ones, and
   stops if a figure differs from the article. Without `--check` it writes them.
 - **The range** (`later/range.csv`). The estimate is the sealed 0.2201, 24.6 per
   cent. Four 90 per cent intervals made for ten yearly points or one treated
@@ -278,6 +278,16 @@ manifest and `13_results.py` prints in its own section. md5
   | Averages of dollars instead of logs | 0.0509 | no |
   | Yearly trend 2010-2019, times seven | 0.0450 | yes |
 
+- **Five more statements** (`later/statements.csv`), added to this script on
+  30 December 2026. The article gained them on 27 December too, and they follow
+  from tables already here. Landscape's pay averaged 26.3 per cent below the
+  comparison jobs before its ladder and 8.1 per cent below after. June 2015 to
+  June 2016 accounts for 94.6 per cent of the gain, in logs, where the article
+  says "nearly the whole" and gives no number, so the script shows that share and
+  does not compare it. Over the 7.5 years between the two periods' middles, a
+  drift of 1.6 per cent a year would bring the gain down to the 10.5 per cent
+  line, and 3.0 per cent a year would leave none. The middle landscape worker's
+  basic pay was 6.5 to 12.3 per cent above the first rung in the after years.
 - **One value read here from `raw/`.** The basic-pay way uses the June 2010
   cashier row that `10_load.py` does not match (item 12), S$1,000 at the 25th
   percentile. No other line uses it.
