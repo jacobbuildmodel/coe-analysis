@@ -63,14 +63,16 @@ Both were found by internal consistency checks and then verified against an inde
 published result for the same bidding day before being changed. Both are values copied from
 the row above.
 
-| Where | LTA publishes | Corrected to | Why |
+| Where | LTA's file had | Corrected to | Why |
 |---|---|---|---|
 | 2010-01 exercise 2, Category D premium | 20,090 | **852** | Identical to Category C's premium in the same exercise. Motorcycle premiums either side were 889 and 852. |
 | 2010-02 exercise 1, Category B quota | 1,154 | **693** | Identical to Category A's quota in the same exercise, and about 1.7 times Category B's neighbours. Produces the file's only exercise with fewer bids than certificates, which cannot happen above a reserve price. |
 
-`02_clean.py` asserts the original wrong values, so it fails loudly if LTA ever fixes the
-source file. If that assertion fires, the corrections are no longer needed and the article
-text about them needs updating.
+**Corrected at the source on 28 December 2026.** Both were reported to data.gov.sg on
+27 December 2026, with a third from November 2026, which is after this study's data ends.
+All three are now right in its file. `raw.csv` here is still the copy of 18 August 2026, so
+`02_clean.py` still makes both corrections. It accepts the wrong value or the right one in
+each cell, and stops at anything else. No result changes.
 
 Five records were spot-checked against published figures and match exactly: four untouched
 ones (2023-10 exercise 2 Category E at 158,004; 2025-09 exercise 2 Category A at 119,003;

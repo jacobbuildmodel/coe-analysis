@@ -33,7 +33,7 @@ The distinction between the two claims is the one most easily lost.
 Both were caught by internal consistency checks, then confirmed against independently
 published contemporaneous results.
 
-| Where | LTA publishes | Correct value | How we know |
+| Where | LTA's file had (August 2026) | Correct value | How we know |
 |---|---|---|---|
 | 2010-01 exercise 2, Cat D premium | 20,090 | **852** | Identical to Cat C's premium in the same exercise. Cat D was 889 before and 852 after. Published result for 20 Jan 2010 confirms 852. |
 | 2010-02 exercise 1, Cat B quota | 1,154 | **693** | Identical to Cat A's quota in the same exercise, ~1.7× Cat B's neighbours, and it produced the dataset's only "undersubscribed" exercise — 930 bids for 1,154 certificates, which cannot happen in a market clearing above the reserve price. Published figure confirms 693. |
@@ -163,7 +163,7 @@ differently. Stating that plainly is stronger than a clean number would have bee
 |---|---|
 | `raw.csv` | LTA's file exactly as downloaded |
 | `01_explore.py` | Data quality checks — this is what caught the errors |
-| `02_clean.py` | The two corrections, with assertions so they fail loudly if the source changes |
+| `02_clean.py` | The two corrections, each accepts the wrong value or the right one and stops at anything else |
 | `03_regress.py` | Four specifications, the A/B test, the era table |
 | `04_decompose.py` | The quota-vs-demand decomposition and policy arithmetic |
 | `05_chartdata.py` | Chart data prep |
