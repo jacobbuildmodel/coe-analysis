@@ -184,16 +184,18 @@ print(f"    Sidak-adjusted p on the smallest: {1-(1-ps[0])**5:.4f}")
 
 # ---- 8. is the "mean reversion" in section 4 real, or arithmetic? ------------
 print("\n" + "=" * 78)
-print("8.  PLACEBO FOR SECTION 4")
+print("8.  SIMULATED MARKETS TO SET BESIDE SECTION 4")
 print("    run_up = ln_p1 - ln_p2(prev)  and  d = ln_p2 - ln_p1  share ln_p1")
 print("    with opposite signs. Any transitory component in the premium therefore")
-print("    produces a negative coefficient with no predictability behind it.")
-print("    Two simulated markets, neither of which contains any exploitable pattern:")
+print("    produces a negative coefficient. That does not make the pattern useless:")
+print("    premiums are prices people paid, so a wobble in one exercise is a real")
+print("    chance to pay less in the next. Three simulated markets. In the pure")
+print("    random walk the jump says nothing about the gap; in the other two it does:")
 print("=" * 78)
 rng = np.random.default_rng(20260821)
 for label, phi in [("pure random walk (no transitory noise)", 0.0),
                    ("random walk + transitory noise, equal variance", 1.0),
-                   ("random walk + transitory noise, half variance", 0.5)]:
+                   ("random walk + transitory noise, quarter variance", 0.5)]:
     coefs = []
     for _ in range(2000):
         n = 200
@@ -208,9 +210,10 @@ for label, phi in [("pure random walk (no transitory noise)", 0.0),
 print("\n    Observed run-up coefficients: " +
       ", ".join(f"{c}={smf.ols('d ~ prev_move + run_up + osub1', data=w[w.cat==c].dropna(subset=['prev_move','run_up','osub1'])).fit().params['run_up']:+.3f}"
                 for c in CATS))
-print("    These sit inside the range a market with NO exploitable pattern produces.")
+print("    A coefficient of this size does not show whether the pattern could be used.")
+print("    Sections 9 and 12 test that, on months the rule has not seen.")
 print("    The predictor that does NOT share a term with d -- last month's gap --")
-print("    is insignificant for Cat A (p = 0.12).")
+print("    is insignificant for Cat A (p = 0.12), but not for B, C or E (section 4).")
 
 # ---- 9. the rule, tested out of sample ---------------------------------------
 print("\n" + "=" * 78)
@@ -317,15 +320,16 @@ print("""
   * Categories B and E: the second exercise is about 1.2% dearer on average,
     and this survives a Bonferroni correction. B and E are linked by arbitrage,
     so it is one finding, not two.
-  * It is not stable: the sign is negative through 2014-2019 for every category.
-  * It is not predictable in advance. The apparent mean reversion in section 4
-    is what a market with no exploitable pattern produces (section 8), and a
-    rule fitted before 2019 does no better than a coin after it (sections 9, 12).
+  * It is not stable: the average gap is negative through 2014-2019 for
+    every category, and none of those averages can be told from zero (section 3).
+  * In Category A a forecast did not help. A rule built on the apparent mean
+    reversion in section 4 and fitted before 2019 does no better than a coin
+    after it (sections 9, 12). The simulated markets in section 8 are not the
+    reason: in two of the three the pattern could have been used.
   * Even perfect foresight -- knowing both prices before choosing -- is worth
     about 2% of the premium, roughly $1,800 on a recent Category A certificate.
   * Waiting six months moves the price three times as much as choosing the
-    exercise, and section 3 of the main piece shows that direction is not
-    forecastable either.
+    exercise. Whether that move can be forecast is not tested here.
 """)
 
 # ---- 14. is it a round effect at all, or just drift? -------------------------

@@ -1,0 +1,255 @@
+##############################################################################
+# EXERCISE 1 vs EXERCISE 2 WITHIN THE MONTH
+# 201 complete months per category, 2010-01 to 2026-12
+##############################################################################
+
+==============================================================================
+1.  MEAN WITHIN-MONTH GAP    d = ln(premium_2) - ln(premium_1)
+    positive => the second exercise of the month is dearer
+==============================================================================
+cat    mean d    as %   HAC se        p          95% CI (%)  sd of d (%)  2nd cheaper    N
+A     +0.0053   +0.53   0.0045   0.2416       [-0.35,+1.41]         7.22        44.3%  201
+B     +0.0107   +1.07   0.0048   0.0250       [+0.13,+2.02]         7.68        43.3%  201
+C     +0.0010   +0.10   0.0045   0.8304       [-0.79,+0.99]         7.42        46.8%  201
+D     -0.0005   -0.05   0.0066   0.9357       [-1.33,+1.24]         9.50        48.8%  201
+E     +0.0103   +1.04   0.0038   0.0063       [+0.29,+1.79]         5.91        38.3%  201
+
+    Signal-to-noise: mean gap divided by its own standard deviation
+      Cat A: 0.53% mean vs 7.22% sd -> ratio 0.073
+      Cat B: 1.07% mean vs 7.68% sd -> ratio 0.140
+      Cat C: 0.10% mean vs 7.42% sd -> ratio 0.013
+      Cat D: 0.05% mean vs 9.50% sd -> ratio 0.006
+      Cat E: 1.04% mean vs 5.91% sd -> ratio 0.176
+
+==============================================================================
+2.  CONTROLLING FOR THE WITHIN-MONTH QUOTA CHANGE
+    d = a + b*dq  ->  'a' is the round-2 gap holding quota fixed
+==============================================================================
+cat    a (round-2 gap)     p(a)   b (quota)     p(b)    mean dq      R2
+A              +0.0055   0.2046      -0.209   0.1576    +0.0014   0.008
+B              +0.0107   0.0247      -0.026   0.9225    +0.0002   0.000
+C              +0.0019   0.6648      -0.133   0.0227    +0.0073   0.013
+D              -0.0006   0.9298      +0.013   0.9233    +0.0029   0.000
+E              +0.0103   0.0067      -0.005   0.9205    -0.0032   0.000
+
+==============================================================================
+3.  STABILITY ACROSS ERAS    (mean d, %; * = p<0.05, HAC)
+==============================================================================
+era                                   A            B            C            D            E   months
+2010-2013 quota crunch           +1.52        +3.23*       +0.66        -1.02        +2.51*       48
+2014-2019 normalisation          -0.96        -0.59        -1.12        -0.20        -0.21        72
+2020-2022 covid                  +1.84*       +2.87*       +1.75*       +0.29        +2.00*       33
+2023-2026 record highs           +0.89        +0.23        +0.24        +0.92        +0.82        48
+
+    Sign of the mean gap, year by year (Cat A): +  +  +  -  +  -  +  -  -  -  +  +  +  -  +  +  -
+
+==============================================================================
+4.  PREDICTABILITY -- the test that decides whether this is advice
+    A buyer sees exercise 1's result before exercise 2 opens.
+    Can anything observable at that moment predict d?
+==============================================================================
+cat    lagged gap       p   run-up into ex1       p   oversub in ex1       p      R2
+A          -0.089  0.1512            -0.326  0.0002           +0.008  0.6988   0.106
+B          -0.217  0.0175            -0.227  0.0113           +0.053  0.0003   0.117
+C          -0.173  0.0006            +0.222  0.0592           +0.005  0.8645   0.051
+D          +0.026  0.7013            -0.328  0.0689           -0.005  0.9128   0.154
+E          -0.235  0.0079            +0.311  0.0044           +0.050  0.0049   0.134
+
+==============================================================================
+5.  WHAT THE RULES WOULD HAVE COST, in dollars, Cat A
+    Average premium paid by a buyer following each rule, 2010-2026
+==============================================================================
+
+  Category A (smaller cars), 200 months
+    always exercise 1        $    63,600   -0.21% vs coin flip
+    always exercise 2        $    63,870   +0.21%
+    'wait if prices jumped'  $    63,840   +0.16%
+    coin flip                $    63,735
+    PERFECT FORESIGHT        $    62,299   -2.25%  <- the ceiling
+    worst possible           $    65,170   +2.25%
+
+  Category B (larger cars), 200 months
+    always exercise 1        $    74,346   -0.47% vs coin flip
+    always exercise 2        $    75,044   +0.47%
+    'wait if prices jumped'  $    74,630   -0.09%
+    coin flip                $    74,695
+    PERFECT FORESIGHT        $    72,772   -2.57%  <- the ceiling
+    worst possible           $    76,618   +2.57%
+
+==============================================================================
+6.  FOR SCALE: within-month choice vs everything else
+==============================================================================
+  Cat A: mean |gap| between the two exercises of a month = 5.1%
+         mean |change| over six months                    = 15.1%
+         mean |change| over twelve months                 = 23.3%
+         ratio: waiting six months moves the price 3.0x as much as choosing the round
+
+  Cat B: mean |gap| between the two exercises of a month = 5.4%
+         mean |change| over six months                    = 16.5%
+         mean |change| over twelve months                 = 24.3%
+         ratio: waiting six months moves the price 3.1x as much as choosing the round
+
+==============================================================================
+7.  MULTIPLE TESTING
+==============================================================================
+    Section 1 ran 5 tests (one per category). p-values: 0.006, 0.025, 0.242, 0.830, 0.936
+    Bonferroni threshold for 5 tests at 5%: 0.010
+    Surviving: 1 of 5
+    Sidak-adjusted p on the smallest: 0.0310
+
+==============================================================================
+8.  SIMULATED MARKETS TO SET BESIDE SECTION 4
+    run_up = ln_p1 - ln_p2(prev)  and  d = ln_p2 - ln_p1  share ln_p1
+    with opposite signs. Any transitory component in the premium therefore
+    produces a negative coefficient. That does not make the pattern useless:
+    premiums are prices people paid, so a wobble in one exercise is a real
+    chance to pay less in the next. Three simulated markets. In the pure
+    random walk the jump says nothing about the gap; in the other two it does:
+==============================================================================
+    pure random walk (no transitory noise)           mean coef = -0.001  [-0.14,+0.14]
+    random walk + transitory noise, equal variance   mean coef = -0.333  [-0.46,-0.21]
+    random walk + transitory noise, quarter variance mean coef = -0.167  [-0.30,-0.03]
+
+    Observed run-up coefficients: A=-0.326, B=-0.227, C=+0.222, D=-0.328, E=+0.311
+    A coefficient of this size does not show whether the pattern could be used.
+    Sections 9 and 12 test that, on months the rule has not seen.
+    The predictor that does NOT share a term with d -- last month's gap --
+    is insignificant for Cat A (p = 0.12), but not for B, C or E (section 4).
+
+==============================================================================
+9.  OUT-OF-SAMPLE TEST OF THE TIMING RULE
+    Fit the section-4 regression on 2010-2018 only.
+    Then, month by month from 2019, bid in whichever exercise it predicts
+    will be cheaper -- using only information available beforehand.
+==============================================================================
+  Cat A: rule $   76,160  vs coin flip $   76,101  (+0.08%)   picks the cheaper exercise 53.8% of the time   [ceiling -2.01%]   N=93
+  Cat B: rule $   89,349  vs coin flip $   90,237  (-0.98%)   picks the cheaper exercise 60.2% of the time   [ceiling -2.49%]   N=93
+  Cat C: rule $   58,731  vs coin flip $   58,559  (+0.29%)   picks the cheaper exercise 45.2% of the time   [ceiling -1.44%]   N=93
+  Cat D: rule $    8,656  vs coin flip $    8,646  (+0.12%)   picks the cheaper exercise 37.6% of the time   [ceiling -2.19%]   N=93
+  Cat E: rule $   91,833  vs coin flip $   92,189  (-0.39%)   picks the cheaper exercise 60.2% of the time   [ceiling -1.72%]   N=93
+
+    50% is a coin flip. N is small enough that +/-5 points is noise.
+
+==============================================================================
+10. RECENT ERA IN DOLLARS  (2023-2026, when premiums are six figures)
+==============================================================================
+  Cat A: mean exercise-1 premium $  102,182, exercise-2 $  102,864  (gap $   +682, +0.89%, p=0.227)
+         mean |gap| in dollars $   3,930 | perfect foresight would save $  1,965 per purchase
+  Cat B: mean exercise-1 premium $  117,301, exercise-2 $  117,568  (gap $   +266, +0.23%, p=0.828)
+         mean |gap| in dollars $   5,459 | perfect foresight would save $  2,730 per purchase
+  Cat E: mean exercise-1 premium $  119,121, exercise-2 $  120,159  (gap $ +1,038, +0.82%, p=0.143)
+         mean |gap| in dollars $   3,616 | perfect foresight would save $  1,808 per purchase
+
+==============================================================================
+11. LOOKING FOR A MECHANISM
+    If losing bidders from exercise 1 return in exercise 2, the second
+    exercise should draw more bids for a similar quota.
+==============================================================================
+cat    bids ex1   bids ex2   change        p   losers in ex1   corr(losers, extra bids)
+A         1,526      1,513    -0.7%   0.4945             510                     -0.484
+B         1,156      1,148    -0.2%   0.8490             388                     -0.496
+C           396        400    +1.8%   0.0507             154                     -0.366
+D           649        646    -0.5%   0.5571             167                     -0.383
+E           529        524    -0.6%   0.5840             220                     -0.474
+
+==============================================================================
+12. ARE THE OUT-OF-SAMPLE HIT RATES BETTER THAN A COIN?
+==============================================================================
+  Cat A: 50/93 = 53.8%   binomial p = 0.534   
+  Cat B: 56/93 = 60.2%   binomial p = 0.061   
+  Cat C: 42/93 = 45.2%   binomial p = 0.407   
+  Cat D: 35/93 = 37.6%   binomial p = 0.022   <- nominally significant, 1 of 5 tests
+  Cat E: 56/93 = 60.2%   binomial p = 0.061   
+
+  Expected number of nominally significant results from 5 pure coins: 0.25
+
+==============================================================================
+13. ROBUSTNESS OF THE TWO SIGNIFICANT RESULTS (B and E)
+==============================================================================
+  Correlation of the within-month gap d across categories:
+cat     A     B     C     D     E
+cat                              
+A    1.00  0.49  0.27  0.08  0.51
+B    0.49  1.00  0.25  0.06  0.80
+C    0.27  0.25  1.00  0.08  0.35
+D    0.08  0.06  0.08  1.00  0.10
+E    0.51  0.80  0.35  0.10  1.00
+
+  Cat B and Cat E are linked by arbitrage (open certificates are bid up
+  for large cars), so these are not two independent confirmations.
+
+  Leave-one-era-out, mean gap (%) with HAC p:
+    Cat B:
+      dropping 2010-2013 quota crunch      +0.41%  p = 0.4461  N=153
+      dropping 2014-2019 normalisation     +2.01%  p = 0.0006  N=129
+      dropping 2020-2022 covid             +0.72%  p = 0.1713  N=168
+      dropping 2023-2026 record highs      +1.34%  p = 0.0102  N=153
+    Cat E:
+      dropping 2010-2013 quota crunch      +0.58%  p = 0.1167  N=153
+      dropping 2014-2019 normalisation     +1.75%  p = 0.0003  N=129
+      dropping 2020-2022 covid             +0.85%  p = 0.0385  N=168
+      dropping 2023-2026 record highs      +1.11%  p = 0.0187  N=153
+
+  Split-half (first 98 months vs last 98 months):
+    Cat A: first half  +0.44% (p=0.496)   second half  +0.61% (p=0.324)
+    Cat B: first half  +1.21% (p=0.070)   second half  +0.94% (p=0.155)
+    Cat C: first half  -0.34% (p=0.667)   second half  +0.52% (p=0.218)
+    Cat D: first half  -0.18% (p=0.859)   second half  +0.07% (p=0.939)
+    Cat E: first half  +0.91% (p=0.145)   second half  +1.16% (p=0.007)
+
+##############################################################################
+# BOTTOM LINE
+##############################################################################
+
+  * Categories A, C, D: no within-month difference. Nothing to report.
+  * Categories B and E: the second exercise is about 1.2% dearer on average,
+    and this survives a Bonferroni correction. B and E are linked by arbitrage,
+    so it is one finding, not two.
+  * It is not stable: the average gap is negative through 2014-2019 for
+    every category, and none of those averages can be told from zero (section 3).
+  * In Category A a forecast did not help. A rule built on the apparent mean
+    reversion in section 4 and fitted before 2019 does no better than a coin
+    after it (sections 9, 12). The simulated markets in section 8 are not the
+    reason: in two of the three the pattern could have been used.
+  * Even perfect foresight -- knowing both prices before choosing -- is worth
+    about 2% of the premium, roughly $1,800 on a recent Category A certificate.
+  * Waiting six months moves the price three times as much as choosing the
+    exercise. Whether that move can be forecast is not tested here.
+
+
+==============================================================================
+14. THE TEST THAT MATTERS: round effect, or simply a rising market?
+    In a market drifting upward, exercise 2 is dearer than exercise 1 for
+    no reason other than that it happens later. Split the monthly drift:
+        within  = ln_p2(m) - ln_p1(m)      [the fortnight inside a month]
+        between = ln_p1(m+1) - ln_p2(m)    [the fortnight across the join]
+    Under pure drift these are equal. A real round effect makes within > between.
+==============================================================================
+cat    within (%)   between (%)   difference      se        p
+A           +0.59         +0.39        +0.20  0.0074   0.7881
+B           +1.26         -0.30        +1.56  0.0071   0.0290
+C           +0.11         +0.69        -0.58  0.0059   0.3236
+D           -0.07         +1.31        -1.36  0.0115   0.2325
+E           +1.09         -0.15        +1.25  0.0040   0.0021
+
+    Read this row by row. If 'difference' is near zero and insignificant, the
+    apparent round effect is drift: the second exercise is dearer because it is
+    later, not because it is second. A buyer cannot use that, because the next
+    exercise after it is dearer again by the same logic.
+
+==============================================================================
+15. 'ALWAYS BID IN THE FIRST EXERCISE' -- an unconditional rule
+    Requires no forecast. Decide it on 2010-2018, then live with it.
+==============================================================================
+cat    2010-18 gap   rule chosen   2019-26 saving   $ saved/purchase   months better
+A           +0.33%    exercise 1           -0.38%               +288           58.1%
+B           +0.91%    exercise 1           -0.50%               +453           61.3%
+C           -0.42%    exercise 2           +0.31%               -182           44.1%
+D           -0.21%    exercise 2           +0.10%                 -9           52.7%
+E           +0.78%    exercise 1           -0.58%               +531           63.4%
+
+    'Months better' is how often the chosen exercise was in fact the cheaper one.
+    A coin gives 50%. The saving is an average across months, not a guarantee in
+    any single one -- the standard deviation of the gap is around 7%, so in any
+    given month the rule is roughly as likely to cost you as to save you. It only
+    shows up over many purchases, and a person buys a car every several years.
