@@ -95,37 +95,35 @@ exercise does not show them arriving.
 
 *(The output reports a negative correlation between "losers in exercise 1" and "extra
 bids in exercise 2". Do not use it: both terms contain `bids_received₁` with opposite
-signs, so the negative sign is arithmetic, not behaviour. Same trap as §5 below.)*
+signs, so the negative sign comes from how the two are built.)*
 
 ---
 
-## 5. It is not forecastable — and the apparent evidence that it is, is an artifact
+## 5. What looks forecastable did not help in Category A after 2018
+
+*(Corrected January 2027. This section used to say the coefficient was "arithmetic", with "no predictability behind it". That was wrong.)*
 
 Regressing `d` on things a buyer knows before exercise 2 opens gives what looks like
 strong mean reversion: a big jump into exercise 1 predicts a fall in exercise 2
 (Cat A coefficient −0.323, p = 0.0002).
 
-**That coefficient is arithmetic.** The predictor `run_up = ln p₁ − ln p₂(prev)` and the
-outcome `d = ln p₂ − ln p₁` both contain `ln p₁` with opposite signs. Any transitory
-component in the premium — auction noise, a lumpy week of bids — produces a negative
-coefficient with no predictability behind it.
+The predictor `run_up = ln p₁ − ln p₂(prev)` and the outcome `d = ln p₂ − ln p₁` both contain
+`ln p₁` with opposite signs, so any passing wobble in the premium produces a negative
+coefficient. That does not make the pattern useless: premiums are prices people paid, so a
+wobble in one exercise is a real chance to pay less in the next.
 
-Simulated markets containing **no exploitable pattern whatsoever**, 2,000 runs each:
+Three simulated markets, 2,000 runs each. In the first the jump says nothing about the gap; in
+the other two it does:
 
 | Simulated market | coefficient | 95% range |
 |---|---|---|
 | pure random walk, no transitory noise | −0.001 | [−0.14, +0.14] |
-| random walk + transitory noise, half variance | −0.167 | [−0.30, −0.03] |
+| random walk + transitory noise, quarter variance | −0.167 | [−0.30, −0.03] |
 | random walk + transitory noise, equal variance | **−0.333** | [−0.46, −0.21] |
 
-Observed: A = −0.323, B = −0.207, D = −0.332 — all inside the range a market with
-nothing in it produces. Cat C (+0.223) and Cat E (+0.305) come out positive, which no
-story predicts and which is itself a sign the coefficients are noise. The one predictor that shares no term with `d` — last month's
-gap — is insignificant for Cat A (p = 0.12).
-
-**This is the same placebo logic as the EV section of the main piece,** and it is worth
-saying so: the mean reversion is the strongest-looking result in the whole exercise and
-it is the one that dissolves.
+Observed: A = −0.323, B = −0.207, C = +0.223, D = −0.332, E = +0.305. A coefficient of this size
+does not show whether the pattern could be used. Section 6 tests that, on months the rule has
+not seen. Last month's gap, which shares no term with `d`, is insignificant for Cat A (p = 0.12).
 
 ---
 
@@ -142,9 +140,9 @@ information available beforehand:
 | D | +0.15% | **37.5%** | 0.025 |
 | E | −0.48% | **61.4%** | 0.042 |
 
-Two nominally significant results out of five, **pointing in opposite directions** — D
-significantly worse than a coin, E significantly better. That is what multiple testing
-looks like. Expected count of nominal significances from five actual coins: 0.25.
+Two nominally significant results out of five, **pointing in opposite directions**: D
+worse than a coin, E better. Neither survives a correction for five tests. Five fair coins
+would give two or more such results about 2 times in 100.
 
 ---
 
@@ -183,8 +181,8 @@ and nobody has it.
 | A | 5.1% | 15.2% | 3.0× |
 | B | 5.3% | 16.6% | 3.1× |
 
-Waiting six months moves the price three times as much as choosing the exercise — and
-the main piece shows that direction is not forecastable either.
+Waiting six months moves the price three times as much as choosing the exercise. Whether
+that move can be forecast is not tested here.
 
 ---
 

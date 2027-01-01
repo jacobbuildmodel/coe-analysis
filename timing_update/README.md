@@ -5,4 +5,5 @@ December 2026. Against the copy of 18 August 2026, 45 records are new and two ce
 28 December 2026. All 45 new premiums match LTA's own table (M11, COE Results 2025 to 2026).
 
 To rerun, copy `02_clean.py` and `08_bidding_round.py` from the folder above into this one and run them in that order. Nothing in either was
-changed. The output is `output_to_2026-12.txt`; `second_check.py` recomputes the gaps with separate code.
+changed. The output is `output_to_2026-12.txt`; `second_check.py` and
+`second_check_rules.py` recompute the gaps, the halves and the fixed rule with separate code.

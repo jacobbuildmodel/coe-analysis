@@ -320,7 +320,7 @@ print("""
   * Categories B and E: the second exercise is about 1.2% dearer on average,
     and this survives a Bonferroni correction. B and E are linked by arbitrage,
     so it is one finding, not two.
-  * It is not stable: the average gap is slightly negative through 2014-2019 for
+  * It is not stable: the average gap is negative through 2014-2019 for
     every category, and none of those averages can be told from zero (section 3).
   * In Category A a forecast did not help. A rule built on the apparent mean
     reversion in section 4 and fitted before 2019 does no better than a coin
