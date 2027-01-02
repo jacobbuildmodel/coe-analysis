@@ -110,7 +110,7 @@ Or one at a time, in this order. Every script reads and writes in the working di
 | `10_deregistration.py` | Whether the quota is exogenous. Variance decomposition by LTA announcement, lagged-price tests, announcement fixed effects, and a bound on how large the bias would have to be. Corrected 22 December 2026. | `analysis.csv`, `quota_periods.csv` | stdout |
 | `11_later_checks.py` | Checks added after publication: other start and stopping years, a trend inside each year, each category's own year effects, the direction of yearly changes. Added 27 December 2026. | `analysis.csv` | stdout |
 | `12_era_pvalues.py` | Prints the p-values in the COE quota page's table of estimates by era, and its "p-value of 0.25", beside the estimates. Added 2 January 2027. | `analysis.csv` | stdout |
-| `13_page_figures.py` | Prints 22 smaller figures that the COE quota, COE timing, COE or ERP and CDC vouchers pages print and no other script did, each beside the page's words. Stops if one no longer matches. Added 2 January 2027. | `analysis.csv`, `quota_periods.csv`, `erp/out/annual.csv`, `cdc/THESIS.md` | stdout |
+| `13_page_figures.py` | Prints 29 smaller figures that the COE quota, COE timing, COE or ERP and CDC vouchers pages print and no other script did, each beside the page's words. Stops if one no longer matches. Added 2 January 2027; the seven counted from 2016 or 2019 on the COE quota page later that month. | `analysis.csv`, `quota_periods.csv`, `erp/out/annual.csv`, `cdc/THESIS.md` | stdout |
 | `15_page_figures.py` | The same for the COE win rates and motorcycle COEs pages: 21 figures that the scripts in `win-rate/` and `motorcycles/` do not print as the page gives them, each beside the page's words. Stops if one no longer matches. Numbered after `motorcycles/14_figures.py`. Added 2 January 2027. | `analysis.csv` | stdout |
 
 `02` must run before anything numbered higher. `03` through `13` are independent of each
@@ -125,6 +125,8 @@ read the `analysis.csv` that `02_clean.py` builds in this directory, so run `02`
 `pwm/16_later_checks.py`, added 28 December 2026, is run by this directory's `run_all.sh`
 and not by `pwm/run_all.sh`. It gives the range of 15 to 38 per cent, the seven other ways of
 measuring the third bet, and five smaller statements that the wages article prints.
+`pwm/17_by_kind_of_job.py`, added in January 2027 after the results, is run the same way. It gives landscape's
+gain against the shop and food jobs alone and against the clerks and drivers alone.
 
 One raw file and one cleaning step feed every analysis. A second repository would mean a
 second copy of `raw.csv` to keep identical, and the two would drift the first time the

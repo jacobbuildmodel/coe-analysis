@@ -45,3 +45,5 @@ bash pwm/run_all.sh
 
 echo; echo "== PWM piece: later checks, not scored (pwm/THESIS_ADDENDUM.md item 13)"
 python3 pwm/16_later_checks.py --check
+echo; echo "== PWM piece: the gain by kind of comparison job, not scored (item 14)"
+python3 pwm/17_by_kind_of_job.py
