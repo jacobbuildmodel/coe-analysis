@@ -8,6 +8,9 @@ To rerun, copy `02_clean.py` and `08_bidding_round.py` from the folder above int
 the same scripts that produce the results to July; only the data is newer. The output is `output_to_2026-12.txt`; `second_check.py` and
 `second_check_rules.py` recompute the gaps, the halves and the fixed rule with separate code.
 
+`three_results.py`, added 2 January 2027, prints the page's other three results of 1 January: the fixed rule in the five new months alone
+($1,720, $4,483, $994), its percentages averaged month by month (-0.48, -0.89, -0.75), and the forecast's score without tied months (45 and 32 of 88).
+
 ## Printed sentences that describe July, not December
 
 The script's closing summary and a few labels are fixed text, written for the data to July 2026. The tables above them are computed from

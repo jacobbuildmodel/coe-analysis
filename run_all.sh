@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Reproduce everything, in order, from raw.csv.
-# 02 must run first. 03 through 11 are independent of one another.
+# 02 must run first. 03 through 12 are independent of one another.
 set -euo pipefail
 
 echo "== 01 data quality pass (diagnostic; found the two source errors)"
@@ -10,10 +10,14 @@ echo; echo "== 02 build analysis.csv, with both corrections asserted"
 python3 02_clean.py
 
 for s in 03_regress 04_decompose 05_chartdata 06_ev 07_av_benchmark \
-         08_bidding_round 09_figures 10_deregistration 11_later_checks; do
+         08_bidding_round 09_figures 10_deregistration 11_later_checks \
+         12_era_pvalues; do
   echo; echo "== ${s}"
   python3 "${s}.py"
 done
+
+echo; echo "== COE timing: three results of 1 January 2027 that only this script prints"
+python3 timing_update/three_results.py
 
 echo; echo "== figure overflow check (DejaVu Sans, needs playwright + chromium)"
 python3 tools/check_figure_overflow.py figs/mechanism.svg figs/indexed.svg \
