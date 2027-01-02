@@ -36,6 +36,10 @@ fi
 echo; echo "== ERP piece (erp/), its own steps and checksums"
 bash erp/run_all.sh
 
+echo; echo "== figures the pages print that no other script did (13 reads erp/out, so it runs after erp/)"
+python3 13_page_figures.py
+python3 15_page_figures.py   # the same for COE win rates and motorcycle COEs; needs only 02
+
 echo; echo "== PWM piece (pwm/): synthetic tests always; real steps only once sealed"
 bash pwm/run_all.sh
 

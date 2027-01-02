@@ -94,7 +94,7 @@ ad(f'<text x="{R+10}" y="{Y(last)+19:.1f}" font-size="14" fill="{INK3}">'
 ad(f'<text x="{L}" y="{B+42}" font-size="14" fill="{INK3}">'
    f'Share of Category A bids that succeeded, annual</text>')
 ad(f'<text x="{L}" y="{B+58}" font-size="14" fill="{INK3}">'
-   f'means of 24 bidding exercises.</text>')
+   f'means of each year\'s bidding exercises.</text>')
 ad(f'<text x="{L}" y="{B+80}" font-size="14" fill="{INK3}">'
    f'Over the same years the average premium ran from</text>')
 ad(f'<text x="{L}" y="{B+96}" font-size="14" fill="{INK3}">'

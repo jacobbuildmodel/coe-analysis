@@ -106,7 +106,7 @@ ad(f'<text x="{R+10}" y="{Y(m.iloc[-1])+19:.1f}" font-size="14" fill="{INK3}">20
 ad(f'<text x="{L}" y="{B+42}" font-size="14" fill="{INK3}">'
    f'Annual mean premiums, indexed to 100 in {BASE}. A full</text>')
 ad(f'<text x="{L}" y="{B+58}" font-size="14" fill="{INK3}">'
-   f'year holds 24 bidding exercises.</text>')
+   f'year holds 24 bidding exercises (18 in 2020).</text>')
 ad(f'<text x="{L}" y="{B+80}" font-size="14" fill="{INK3}">'
    f'2026 has run 15, so the final point is a part year.</text>')
 ad(f'<text x="{L}" y="{B+96}" font-size="14" fill="{INK3}">'
