@@ -295,3 +295,22 @@ manifest and `13_results.py` prints in its own section. md5
   in `SEAL_MANIFEST.md` or in the items above is changed. For that reason
   `pwm/run_all.sh` and `14_manifest.py` do not know this script: its checksums are
   in `later/CHECKSUMS.md5`, and the repository's own `run_all.sh` runs it.
+
+## 14. 17_by_kind_of_job.py: the gain by kind of comparison job, NOT SCORED (January 2027, after the data was opened)
+
+- **Added after the data was opened, and after the results were published.** A review
+  in January 2027 asked how far landscape's gain depends on which jobs it is compared
+  with. The split was chosen with the results known.
+- **Command.** `python3 pwm/17_by_kind_of_job.py`, from the repository root. It
+  stops if a figure differs from the article.
+- **What it does.** The sealed T2 estimate, with the eight sealed comparison jobs
+  split by kind. Against the five shop and food jobs (shop assistants, cashiers,
+  waiters, kitchen assistants, food and drink stall assistants) the gain is 19.3 per
+  cent. Against the three others (office clerks, van drivers, lorry drivers) it is
+  33.9 per cent. Against all eight, as sealed, it is 24.6 per cent.
+- **How to read it.** Two comparison sets inside the sealed one, with no interval of
+  their own. Both gains are above the 10.5 per cent line. The split is by kind of
+  job, not by pay: cashiers and shop assistants started above waiters and food stall
+  assistants, and their pay grew about as fast.
+- **No rule changed.** T2 stays as sealed. The script writes no file, and no script,
+  output or score listed in `SEAL_MANIFEST.md` is changed.

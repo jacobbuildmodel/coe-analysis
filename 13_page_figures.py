@@ -1,12 +1,13 @@
 """Run: python3 13_page_figures.py   (after 02_clean.py, which builds analysis.csv; from any folder)
 
-Prints 22 figures that four published pages print and no other script did: COE quota, COE timing,
+Prints 26 figures that four published pages print and no other script did: COE quota, COE timing,
 COE or ERP, and CDC vouchers. Each is computed from committed data and shown beside the page's words.
-Written on 2 January 2027, after the results were known. It tests nothing new and scores nothing.
+Written on 2 January 2027, after the results were known. It tests nothing new and scores nothing. The four
+figures for 2016 to 2023 on the COE quota page were added later in January 2027, also after the results.
 Stops with an error if a figure no longer matches its page.
 
 Methods are those of the scripts that made each page's results: 03 and 04 (the slope, year fixed
-effects), 06 (the fake break dates), 08 (the month's two exercises). Where a page's words can be read
+effects, and its interval), 06 (the fake break dates), 08 (the month's two exercises). Where a page's words can be read
 two ways, the page's own reading is checked and the other is printed under it, unchecked.
 
 Reads: analysis.csv, quota_periods.csv, erp/out/annual.csv (built by erp/10_load.py), and the
@@ -40,7 +41,8 @@ def other(text):
 # ---------------------------------------------------------------- COE quota
 print("COE quota (/economics/2026-08-22/), Category A")
 a = df[df.cat == "A"]
-beta = smf.ols("ln_p ~ ln_q + C(year)", data=a).fit().params["ln_q"]
+model = smf.ols("ln_p ~ ln_q + C(year)", data=a).fit(cov_type="HAC", cov_kwds={"maxlags": 8})      # as in 03
+beta, (nearest, steepest) = model.params["ln_q"], sorted(model.conf_int().loc["ln_q"], reverse=True)
 quota, premium = (a.groupby("year")[c].mean() for c in ("quota", "premium"))
 
 
@@ -77,6 +79,24 @@ swing = starts[(starts > starts[starts <= low.month].max()) & (starts <= top.mon
 inside = 1 + len(swing)                                             # and the period the low falls in
 check(f'"The swing spans twelve bidding periods", {low.month} to {top.month}', str(inside), "12")
 other(f"counting only the changes of period between the two ends: {len(swing)}")
+
+
+def share(slope, start, end):
+    """Per cent of the premium's rise, in logs, that the change in the average quota accounts for."""
+    return 100 * slope * np.log(quota[end] / quota[start]) / np.log(premium[end] / premium[start])
+
+
+print("\n  From 2016, the year with the largest average quota, to 2023 (added later in January 2027)")
+assert quota.idxmax() == 2016
+x = 100 * (1 - quota[2023] / quota[2016])
+check('"From 2016 to 2023 the quota fell 69%"', f"{x:.0f}", "69", f"{x:.3f}, {quota[2016]:,.1f} to {quota[2023]:,.1f}")
+x = share(beta, 2016, 2023)
+check('"about half of the premium\'s rise, measured in logs (55%"', f"{x:.0f}", "55", f"{x:.3f}")
+for words, slope, page in (('"... 31% ..."', nearest, "31"), ('"... to 79% across the 95% interval"', steepest, "79")):
+    x = share(slope, 2016, 2023)
+    check(words, f"{x:.0f}", page, f"{x:.3f}, at a slope of {slope:.4f}")
+other("the same share from 2016 to other end years: "
+      + ", ".join(f"{end} {share(beta, 2016, end):.0f}" for end in (2022, 2024, 2025, 2026)))
 
 print('\n  The fake break dates: the table under "Fake break", effect in %')
 w = df[df.cat.isin(["A", "B"])].pivot(index=["month", "bidding_no"], columns="cat", values="premium").reset_index()
