@@ -6,7 +6,7 @@ pricing, low-paid wages and the exchange rate share the repository. One line per
 article, then where its code is.
 
 - [COE quota and premiums, 22 August 2026](https://jacobbuildmodel.github.io/economics/2026-08-22/)
-  Code: the numbered scripts `01_` to `11_` in this folder.
+  Code: the numbered scripts `01_` to `12_` in this folder.
 - [COE bidding-round timing, 29 August 2026](https://jacobbuildmodel.github.io/economics/2026-08-29/)
   Code: the same numbered scripts.
 - [COE win rates, 5 September 2026](https://jacobbuildmodel.github.io/economics/2026-09-05/)
@@ -109,8 +109,9 @@ Or one at a time, in this order. Every script reads and writes in the working di
 | `09_figures.py` | Builds all four published SVGs | `analysis.csv` | `figs/*.svg` |
 | `10_deregistration.py` | Whether the quota is exogenous. Variance decomposition by LTA announcement, lagged-price tests, announcement fixed effects, and a bound on how large the bias would have to be. Corrected 22 December 2026. | `analysis.csv`, `quota_periods.csv` | stdout |
 | `11_later_checks.py` | Checks added after publication: other start and stopping years, a trend inside each year, each category's own year effects, the direction of yearly changes. Added 27 December 2026. | `analysis.csv` | stdout |
+| `12_era_pvalues.py` | Prints the p-values in the COE quota page's table of estimates by era, and its "p-value of 0.25", beside the estimates. Added 2 January 2027. | `analysis.csv` | stdout |
 
-`02` must run before anything numbered higher. `03` through `11` are independent of each
+`02` must run before anything numbered higher. `03` through `12` are independent of each
 other and can run in any order.
 
 ### Later pieces
@@ -233,7 +234,7 @@ repository for the data and code.
 
 | Folder | Piece | URL | Predictions sealed |
 |---|---|---|---|
-| root (`01_` to `11_`) | COE quota and premiums, 22 August 2026 | https://jacobbuildmodel.github.io/economics/2026-08-22/ | Not sealed (written before the sealed-prediction method) |
+| root (`01_` to `12_`) | COE quota and premiums, 22 August 2026 | https://jacobbuildmodel.github.io/economics/2026-08-22/ | Not sealed (written before the sealed-prediction method) |
 | root (`01_` to `10_`) | COE bidding-round timing, 29 August 2026 | https://jacobbuildmodel.github.io/economics/2026-08-29/ | Not sealed (written before the sealed-prediction method) |
 | `win-rate/` | COE win rates, 5 September 2026 | https://jacobbuildmodel.github.io/economics/2026-09-05/ | Not sealed (written before the sealed-prediction method) |
 | `motorcycles/` | Motorcycle and car COE premiums, 12 September 2026 | https://jacobbuildmodel.github.io/economics/2026-09-12/ | Not sealed (written before the sealed-prediction method) |
