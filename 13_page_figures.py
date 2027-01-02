@@ -1,9 +1,9 @@
 """Run: python3 13_page_figures.py   (after 02_clean.py, which builds analysis.csv; from any folder)
 
-Prints 28 figures that four published pages print and no other script did: COE quota, COE timing,
+Prints 29 figures that four published pages print and no other script did: COE quota, COE timing,
 COE or ERP, and CDC vouchers. Each is computed from committed data and shown beside the page's words.
-Written on 2 January 2027, after the results were known. It tests nothing new and scores nothing. The six
-figures counted from 2016 on the COE quota page were added later in January 2027, also after the results.
+Written on 2 January 2027, after the results were known. It tests nothing new and scores nothing. The seven
+figures counted from 2016 or 2019 on the COE quota page were added later in January 2027, also after the results.
 Stops with an error if a figure no longer matches its page.
 
 Methods are those of the scripts that made each page's results: 03 and 04 (the slope, year fixed
@@ -86,19 +86,23 @@ def share(slope, start, end):
     return 100 * slope * np.log(quota[end] / quota[start]) / np.log(premium[end] / premium[start])
 
 
-print("\n  From 2016, the year with the largest average quota, to 2023 (added later in January 2027)")
+print("\n  From 2016, the year with the largest average quota since 2010, to 2023 (added later in January 2027)")
 assert quota.idxmax() == 2016
 x = 100 * (1 - quota[2023] / quota[2016])
-check('"From 2016 to 2023, when the quota fell 69%"', f"{x:.0f}", "69", f"{x:.3f}, {quota[2016]:,.1f} to {quota[2023]:,.1f}")
+check('"From 2016 ... to 2023, the quota fell 69%"', f"{x:.0f}", "69", f"{x:.3f}, {quota[2016]:,.1f} to {quota[2023]:,.1f}")
 x = share(beta, 2016, 2023)
 check('"about half of the premium\'s rise, measured in logs (55%"', f"{x:.0f}", "55", f"{x:.3f}")
 for words, slope, page in (('"... 31% ..."', nearest, "31"), ('"... to 79% across the 95% interval"', steepest, "79")):
     x = share(slope, 2016, 2023)
     check(words, f"{x:.0f}", page, f"{x:.3f}, at a slope of {slope:.4f}")
-for words, end, page in (('"The share depends on the end year: 94% to 2022 ..."', 2022, "94"),
-                         ('"... 37% to 2024"', 2024, "37")):
+for words, end, page in (('"The share depends on the years chosen: from 2016 it is 94% to 2022 ..."', 2022, "94"),
+                         ('"... and 37% to 2024"', 2024, "37")):
     x = share(beta, 2016, end)
     check(words, f"{x:.0f}", page, f"{x:.3f}")
+x = share(beta, 2019, 2023)
+check('"and from 2019 to 2023 it is 20%"', f"{x:.0f}", "20", f"{x:.3f}")
+other("the same share to 2023 from the two start years between: "
+      + ", ".join(f"{start} {share(beta, start, 2023):.0f}" for start in (2017, 2018)))
 other("the same share from 2016 to the last two years: "
       + ", ".join(f"{end} {share(beta, 2016, end):.0f}" for end in (2025, 2026)))
 
