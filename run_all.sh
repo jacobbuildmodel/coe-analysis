@@ -34,3 +34,6 @@ bash erp/run_all.sh
 
 echo; echo "== PWM piece (pwm/): synthetic tests always; real steps only once sealed"
 bash pwm/run_all.sh
+
+echo; echo "== PWM piece: later checks, not scored (pwm/THESIS_ADDENDUM.md item 13)"
+python3 pwm/16_later_checks.py --check

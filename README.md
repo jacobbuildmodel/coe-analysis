@@ -119,6 +119,9 @@ Later pieces live in their own folders, listed at the top. `win-rate/` and `moto
 read the `analysis.csv` that `02_clean.py` builds in this directory, so run `02` first.
 `erp/`, `pwm/`, `sgd/` and `lta-ab/` read their own `raw/` folders and have their own
 `run_all.sh`; `erp/` and `lta-ab/` also cross-check against this directory's `raw.csv`.
+`pwm/16_later_checks.py`, added 28 December 2026, is run by this directory's `run_all.sh`
+and not by `pwm/run_all.sh`. It gives the range of 15 to 38 per cent, the seven other ways of
+measuring the third bet, and five smaller statements that the wages article prints.
 
 One raw file and one cleaning step feed every analysis. A second repository would mean a
 second copy of `raw.csv` to keep identical, and the two would drift the first time the
