@@ -111,6 +111,7 @@ Or one at a time, in this order. Every script reads and writes in the working di
 | `11_later_checks.py` | Checks added after publication: other start and stopping years, a trend inside each year, each category's own year effects, the direction of yearly changes. Added 27 December 2026. | `analysis.csv` | stdout |
 | `12_era_pvalues.py` | Prints the p-values in the COE quota page's table of estimates by era, and its "p-value of 0.25", beside the estimates. Added 2 January 2027. | `analysis.csv` | stdout |
 | `13_page_figures.py` | Prints 22 smaller figures that the COE quota, COE timing, COE or ERP and CDC vouchers pages print and no other script did, each beside the page's words. Stops if one no longer matches. Added 2 January 2027. | `analysis.csv`, `quota_periods.csv`, `erp/out/annual.csv`, `cdc/THESIS.md` | stdout |
+| `15_page_figures.py` | The same for the COE win rates and motorcycle COEs pages: 21 figures that the scripts in `win-rate/` and `motorcycles/` do not print as the page gives them, each beside the page's words. Stops if one no longer matches. Numbered after `motorcycles/14_figures.py`. Added 2 January 2027. | `analysis.csv` | stdout |
 
 `02` must run before anything numbered higher. `03` through `13` are independent of each
 other and can run in any order.
