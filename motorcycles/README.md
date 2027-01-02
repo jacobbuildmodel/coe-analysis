@@ -69,8 +69,7 @@ run so far.
 
 **Sensitivity to the endpoint.** Against full-year 2025 alone, motorcycles are -18% and cars
 +36%. Against the part year of 2026, -14% and +55%. The pooled basis sits between them, and
-the part year understates the motorcycle fall while overstating the car rise, so the headline
-is the conservative reading. `13_motorcycles.py` prints all three.
+the part year shows a smaller motorcycle fall and a larger car rise. `13_motorcycles.py` prints all three.
 
 ## What the analysis does not settle
 
@@ -86,5 +85,5 @@ premium tracks bids per certificate. In levels every correlation is under 0.16. 
 differences it holds for categories A, B and D and cannot be distinguished from zero for C and
 E. The tidy version of this story does not exist in the data, and the piece does not claim it.
 
-**Why motorcycle bidding stopped growing is outside this file.** Licensing, delivery work and
+**Why motorcycle bidding did not grow is outside this file.** Licensing, delivery work and
 the price of the bike itself are not in a COE bidding record.

@@ -83,8 +83,8 @@ print(f"      {'2022 vs 2025-26 pooled':<26} D "
       f"{100*(rec_df[rec_df.cat=='D'].premium.mean()/base_df[base_df.cat=='D'].premium.mean()-1):>+6.1f}%   "
       f"A {100*(rec_df[rec_df.cat=='A'].premium.mean()/base_df[base_df.cat=='A'].premium.mean()-1):>+6.1f}%")
 print("\n    The part year understates the motorcycle fall and overstates the")
-print("    car rise, so the pooled basis is the conservative one for the")
-print("    headline comparison. Annual windows follow as a further check.")
+print("    car rise, so the pooled basis lies between the two annual")
+print("    ones. Annual windows follow as a further check.")
 
 for base in (2022, 2023):
     print(f"\n    {base} to 2026")
@@ -111,8 +111,8 @@ for y in range(2021, 2027):
         s = g[g.cat == c].set_index("year")
         row += f"{100*s.br[y]/s.br[2021]:>9.0f}"
     print(row)
-print("\n    Motorcycle bidding has sat in a narrow band since 2021 while car")
-print("    bidding roughly doubled.")
+print("\n    Motorcycle bidding has sat in a narrow band since 2021. Car")
+print("    bidding (A and B together) roughly doubled between 2022 and 2025-26.")
 
 # ---- 5. the estimated slope, for context -------------------------------
 print("\n" + "=" * 74)
