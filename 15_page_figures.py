@@ -138,7 +138,7 @@ check('"more than a third of the 17%"', "yes" if alone / fall > 1 / 3 else "no",
 other(f"the same share in logs: {100 * beta['D'] * np.log(quota) / np.log(1 - fall / 100):.0f}%")
 
 x = beta["D"] / beta["A"]
-check('"more than twice the car one", "more than twice ... Category A"', "yes" if x > 2 else "no", "yes",
+check('"more than twice the Category A one"', "yes" if x > 2 else "no", "yes",
       f"{x:.2f} times: {beta['D']:.3f} over {beta['A']:.3f}")
 other(f"against Category B, the larger cars: {beta['D'] / beta['B']:.2f} times")
 

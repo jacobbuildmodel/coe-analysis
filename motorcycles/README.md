@@ -19,7 +19,7 @@ a fresh download will not match the published checksums.
 ## Running it
 
 ```
-python3 13_motorcycles.py    # every number in the piece
+python3 13_motorcycles.py    # the numbers in the piece; ../15_page_figures.py prints the rest
 python3 14_figures.py        # figs/moto_vs_car.svg, needs 13 to have run
 python3 ../tools/check_figure_overflow.py figs/moto_vs_car.svg   # DejaVu Sans margin check
 ```
